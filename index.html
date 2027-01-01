@@ -4,108 +4,139 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Honey Drops - عسل حر 100% طبيعي | طنجة و أرفود</title>
+<meta name="description" content="عسل حر 100% طبيعي من محلنا في طنجة و أرفود، 8 أنواع، التوصيل إلى المغرب كاملًا والدفع عند الاستلام. @honey_drops3">
 <meta name="theme-color" content="#F59E0B">
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800;900&display=swap');
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Cairo',sans-serif}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Cairo','Segoe UI',Tahoma,sans-serif}
 html{scroll-behavior:smooth}
-body{background:#120A00;color:#FFF7ED;overflow-x:hidden}
-body::before{content:'';position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,#120A00,#241200 45%,#120A00)}
-bdi{ direction:ltr!important;unicode-bidi:isolate!important;display:inline-block }
+body{background:#120A00;color:#FFF7ED;overflow-x:hidden;transition:background .4s,color .4s}
+body::before{content:'';position:fixed;inset:0;z-index:-1;background:radial-gradient(circle at 15% 10%,rgba(245,158,11,.35),transparent 35%),radial-gradient(circle at 85% 20%,rgba(251,146,60,.25),transparent 35%),radial-gradient(circle at 50% 90%,rgba(146,64,14,.35),transparent 40%),linear-gradient(180deg,#120A00,#241200 45%,#120A00)}
+bdi,.ltr{direction:ltr!important;unicode-bidi:isolate!important;display:inline-block;text-align:left}
 .wrap{max-width:1220px;margin:0 auto}
-.announce{background:linear-gradient(90deg,#92400E,#F59E0B,#92400E);color:#120A00;text-align:center;padding:24px 10px 6px;font-weight:900;font-size:13px;position:relative;z-index:150}
-.honey-drip{height:8px;background:linear-gradient(90deg,#92400E,#F59E0B,#FDE68A,#F59E0B,#92400E);position:fixed;top:0;left:0;right:0;z-index:200}
-header{background:rgba(18,10,0,.72);backdrop-filter:blur(18px);padding:20px 4% 12px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:100;border-bottom:1px solid rgba(245,158,11,.35);gap:10px;flex-wrap:wrap}
-.logo{font-size:22px;font-weight:900;line-height:1.1;background:linear-gradient(90deg,#FDE68A,#F59E0B,#FB923C);-webkit-background-clip:text;background-clip:text;color:transparent}
-.logo span{font-size:10px;color:#FDE68A;-webkit-text-fill-color:#FDE68A;letter-spacing:1px}
+.announce{background:linear-gradient(90deg,#92400E,#F59E0B,#92400E);color:#120A00;text-align:center;padding:28px 10px 8px;font-weight:900;position:relative;z-index:150;font-size:14px}
+.honey-drip{height:10px;background:linear-gradient(90deg,#92400E,#F59E0B,#FDE68A,#F59E0B,#92400E);background-size:200% 100%;animation:shine 3s linear infinite;position:fixed;top:0;left:0;right:0;z-index:200}
+@keyframes shine{to{background-position:200% 0}}
+header{background:rgba(18,10,0,.72);backdrop-filter:blur(18px);padding:24px 4% 14px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:100;border-bottom:1px solid rgba(245,158,11,.35);box-shadow:0 15px 40px rgba(0,0,0,.45);gap:10px;flex-wrap:wrap}
+.logo{font-size:24px;font-weight:900;line-height:1.1;background:linear-gradient(90deg,#FDE68A,#F59E0B,#FB923C);-webkit-background-clip:text;background-clip:text;color:transparent;animation:logoGlow 2.5s ease-in-out infinite}
+@keyframes logoGlow{0%,100%{filter:drop-shadow(0 0 0 rgba(245,158,11,0))}50%{filter:drop-shadow(0 0 12px rgba(245,158,11,.8))}}
+.logo span{font-size:11px;color:#FDE68A;-webkit-text-fill-color:#FDE68A;letter-spacing:2px}
 .header-right{display:flex;gap:8px;flex-wrap:wrap;align-items:center;width:100%}
-#langSelect{padding:8px 12px;border-radius:20px;border:1px solid #F59E0B;background:#241200;color:#FDE68A;font-weight:800;cursor:pointer;font-size:12px}
-#themeBtn{padding:8px 12px;border-radius:20px;border:1px solid #F59E0B;background:linear-gradient(135deg,#FDE68A,#F59E0B);color:#120A00;font-weight:900;cursor:pointer;font-size:12px}
-.lang-btn{padding:7px 11px;border-radius:18px;border:1px solid rgba(245,158,11,.6);background:rgba(255,255,255,.06);color:#FDE68A;cursor:pointer;font-weight:800;font-size:12px}
-.cart-btn{background:linear-gradient(135deg,#F59E0B,#FB923C);color:#120A00;padding:9px 14px;border-radius:20px;font-weight:900;cursor:pointer;position:relative;border:none;font-size:12px}
-#cartCount{position:absolute;top:-7px;inset-inline-end:-7px;background:#EF4444;color:#fff;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:11px}
-.btn{background:#FFF7ED;color:#451A03!important;padding:9px 14px;border-radius:20px;text-decoration:none;font-weight:900;font-size:12px}
-.hero{padding:40px 4% 40px;display:flex;gap:24px;flex-wrap:wrap;align-items:center;position:relative;overflow:hidden}
+#langSelect{padding:10px 14px;border-radius:25px;border:1px solid #F59E0B;background:#241200;color:#FDE68A;font-weight:900;cursor:pointer}
+#themeBtn{padding:10px 16px;border-radius:25px;border:1px solid #F59E0B;background:linear-gradient(135deg,#FDE68A,#F59E0B);color:#120A00;font-weight:900;cursor:pointer;font-size:15px}
+.lang-btn{padding:9px 13px;border-radius:20px;border:1px solid rgba(245,158,11,.6);background:rgba(255,255,255,.06);color:#FDE68A;cursor:pointer;font-weight:800;transition:.25s}
+.lang-btn:hover{background:#F59E0B;color:#120A00}
+.cart-btn{background:linear-gradient(135deg,#F59E0B,#FB923C);color:#120A00;padding:11px 18px;border-radius:25px;font-weight:900;cursor:pointer;position:relative;border:none;box-shadow:0 10px 25px rgba(245,158,11,.35);animation:pulseBtn 2s infinite}
+@keyframes pulseBtn{0%,100%{box-shadow:0 10px 25px rgba(245,158,11,.35)}50%{box-shadow:0 10px 30px rgba(245,158,11,.7);transform:scale(1.03)}}
+#cartCount{position:absolute;top:-8px;inset-inline-end:-8px;background:#EF4444;color:#fff;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:12px}
+.btn{background:#FFF7ED;color:#451A03!important;padding:11px 18px;border-radius:25px;text-decoration:none;font-weight:900}
+.hero{padding:55px 4% 65px;display:flex;gap:30px;flex-wrap:wrap;align-items:center;position:relative;overflow:hidden}
+.hero::after{content:'🍯';position:absolute;font-size:320px;opacity:.06;inset-inline-end:-40px;top:-40px;transform:rotate(-15deg)}
 .hero-text{flex:1;min-width:290px;z-index:2}
-.badge{background:rgba(245,158,11,.15);color:#FDE68A;padding:6px 11px;border-radius:18px;font-weight:800;display:inline-block;border:1px solid rgba(245,158,11,.5);font-size:12px}
-.hero h1{font-size:clamp(32px,6vw,52px);line-height:1.2;margin:14px 0;font-weight:900}
+.badge{background:rgba(245,158,11,.15);color:#FDE68A;padding:8px 14px;border-radius:20px;font-weight:800;display:inline-block;border:1px solid rgba(245,158,11,.5);animation:bounceBadge 2.5s ease-in-out infinite}
+@keyframes bounceBadge{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+.hero h1{font-size:clamp(38px,7vw,64px);line-height:1.12;margin:18px 0;font-weight:900;color:#FFF7ED}
 .hero h1 span{background:linear-gradient(90deg,#FDE68A,#F59E0B,#FB923C);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p{font-size:15px;color:#FDE68A;line-height:1.8}
-.hero-btns{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap}
-.hero-btns a{padding:11px 16px;border-radius:24px;font-weight:900;text-decoration:none;text-align:center;flex:1;min-width:140px;font-size:13px}
-.btn-gold{background:linear-gradient(135deg,#F59E0B,#FB923C);color:#120A00}
+.hero p{font-size:18px;color:#FDE68A;line-height:1.9;opacity:.92}
+.hero-btns{margin-top:24px;display:flex;gap:12px;flex-wrap:wrap}
+.hero-btns a{padding:14px 22px;border-radius:30px;font-weight:900;text-decoration:none;text-align:center;flex:1;min-width:165px;transition:.25s;position:relative;overflow:hidden}
+.hero-btns a::after{content:'';position:absolute;top:0;left:-100%;width:100%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.5),transparent);animation:shineBtn 2.5s infinite}
+@keyframes shineBtn{0%{left:-100%}60%,100%{left:100%}}
+.hero-btns a:hover{transform:translateY(-4px) scale(1.02)}
+.btn-gold{background:linear-gradient(135deg,#F59E0B,#FB923C);color:#120A00;box-shadow:0 15px 35px rgba(245,158,11,.4)}
 .btn-white{background:rgba(255,255,255,.08);color:#FDE68A;border:1px solid rgba(253,230,138,.5)}
-.hero-img{flex:1;min-width:280px;background:rgba(255,255,255,.08);border:1px solid rgba(253,230,138,.35);border-radius:24px;padding:14px;text-align:center}
-.hero-img img{width:100%;aspect-ratio:16/11;object-fit:cover;border-radius:16px;cursor:pointer}
-.hero-img h3{margin-top:10px;font-size:16px}
-.guarantee{background:rgba(16,185,129,.14);border:1px solid rgba(52,211,153,.55);border-radius:14px;padding:11px;text-align:center;margin-top:12px;color:#A7F3D0;font-weight:700;font-size:12px}
-.marquee{background:linear-gradient(90deg,#92400E,#F59E0B,#92400E);color:#120A00;overflow:hidden;white-space:nowrap;padding:9px 0;font-weight:900;font-size:13px}
+.hero-img{flex:1;min-width:290px;background:linear-gradient(145deg,rgba(255,255,255,.14),rgba(255,255,255,.04));border:1px solid rgba(253,230,138,.35);border-radius:32px;padding:18px;text-align:center;box-shadow:0 30px 70px rgba(0,0,0,.55);backdrop-filter:blur(16px);z-index:2;transform-style:preserve-3d;perspective:1000px;transition:transform .2s}
+.hero-img img{width:100%;aspect-ratio:16/11;object-fit:cover;border-radius:22px;border:2px solid rgba(253,230,138,.4);cursor:pointer;max-width:100%;height:auto;transform:translateZ(40px)}
+.hero-img h3{color:#FFF7ED;margin-top:14px}
+.bee-fly{position:absolute;font-size:30px;animation:fly 9s linear infinite;z-index:1}
+@keyframes fly{0%{transform:translate(-10vw,20px) rotate(10deg)}50%{transform:translate(50vw,-35px) rotate(-10deg)}100%{transform:translate(110vw,30px) rotate(10deg)}}
+.guarantee{background:rgba(16,185,129,.14);border:1px solid rgba(52,211,153,.55);border-radius:16px;padding:14px;text-align:center;margin-top:16px;color:#A7F3D0;font-weight:700}
+.marquee{background:linear-gradient(90deg,#92400E,#F59E0B,#92400E);color:#120A00;overflow:hidden;white-space:nowrap;padding:12px 0;font-weight:900;font-size:15px}
 .marquee span{display:inline-block;padding-inline-start:100%;animation:marquee 18s linear infinite}
 @keyframes marquee{to{transform:translateX(-100%)}}
-.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
-.stat{background:rgba(255,255,255,.08);border:1px solid rgba(253,230,138,.35);border-radius:14px;padding:10px;flex:1;min-width:100px;text-align:center}
-.stat b{font-size:20px;color:#FBBF24;display:block}
-.stat span{font-size:11px;color:#FDE68A}
-.section{padding:32px 4%}
-.section h2{font-size:26px;margin-bottom:6px;font-weight:900}
-.section h2::after{content:'';display:block;width:60px;height:4px;border-radius:10px;margin-top:8px;background:linear-gradient(90deg,#F59E0B,#FDE68A)}
-.sub{color:#FDE68A;opacity:.85;margin-bottom:18px;font-size:13px}
-.calc,.quiz{background:rgba(245,158,11,.12);border:1px solid rgba(245,158,11,.45);border-radius:22px;padding:20px;display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between}
+.stats{display:flex;gap:14px;flex-wrap:wrap;margin-top:16px}
+.stat{background:rgba(255,255,255,.08);border:1px solid rgba(253,230,138,.35);border-radius:18px;padding:14px 16px;flex:1;min-width:110px;text-align:center}
+.stat b{font-size:26px;color:#FBBF24;display:block}
+.stat span{font-size:13px;color:#FDE68A}
+.section{padding:42px 4%}
+.section h2{font-size:32px;margin-bottom:8px;color:#FFF7ED;font-weight:900}
+.section h2::after{content:'';display:block;width:75px;height:5px;border-radius:10px;margin-top:10px;background:linear-gradient(90deg,#F59E0B,#FDE68A)}
+.sub{color:#FDE68A;opacity:.85;margin-bottom:24px}
+.calc,.quiz{background:linear-gradient(145deg,rgba(245,158,11,.18),rgba(255,255,255,.04));border:1px solid rgba(245,158,11,.45);backdrop-filter:blur(14px);color:#FFF7ED;border-radius:28px;padding:26px;display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between;box-shadow:0 25px 55px rgba(0,0,0,.4)}
 .quiz{display:block;text-align:center}
-.quiz button{margin:5px;padding:10px 14px;border-radius:20px;border:1px solid #F59E0B;background:rgba(0,0,0,.35);color:#FDE68A;font-weight:800;cursor:pointer;font-size:12px}
-#quizResult{margin-top:12px;font-size:15px;font-weight:900;color:#FDE68A}
-.calc input{width:100%;accent-color:#F59E0B;margin:10px 0}.calc-box{flex:1;min-width:240px}
-.calc-result{background:linear-gradient(135deg,#FDE68A,#F59E0B);color:#451A03;border-radius:16px;padding:16px;text-align:center;flex:1;max-width:240px}
-.calc-result b{font-size:24px}
-.search-bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
-.search-bar input{flex:2;min-width:200px;padding:11px;border-radius:20px;border:1px solid #F59E0B;background:rgba(0,0,0,.25);color:inherit;font-weight:700;outline:none;font-size:13px}
-.search-bar select{flex:1;min-width:150px;padding:11px;border-radius:20px;border:1px solid #F59E0B;background:#241200;color:#FDE68A;font-weight:800;font-size:13px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
-.card{background:rgba(255,255,255,.08);border:1px solid rgba(253,230,138,.28);border-radius:20px;overflow:hidden;position:relative}
-.card::before{content:'⭐ الأفضل';position:absolute;top:10px;inset-inline-start:10px;background:#F59E0B;color:#120A00;font-size:10px;font-weight:900;padding:4px 8px;border-radius:16px;z-index:2}
-.card img{width:100%;height:170px;object-fit:cover;cursor:pointer}
-.card-body{padding:13px}.card-body h3{font-size:16px}
-.card-body p{color:#FDE68A;opacity:.88;font-size:12px;margin:6px 0;line-height:1.6}
-.meter{height:8px;background:rgba(255,255,255,.12);border-radius:10px;overflow:hidden;margin:8px 0}
-.meter div{height:100%;background:linear-gradient(90deg,#FDE68A,#F59E0B,#EA580C);border-radius:10px}
+.quiz button{margin:6px;padding:13px 19px;border-radius:25px;border:1px solid #F59E0B;background:rgba(0,0,0,.35);color:#FDE68A;font-weight:900;cursor:pointer;transition:.25s}
+.quiz button:hover{background:#F59E0B;color:#120A00;transform:translateY(-3px) scale(1.05)}
+#quizResult{margin-top:16px;font-size:19px;font-weight:900;color:#FDE68A}
+.calc input{width:100%;accent-color:#F59E0B;margin:12px 0}.calc-box{flex:1;min-width:250px}
+.calc-result{background:linear-gradient(135deg,#FDE68A,#F59E0B);color:#451A03;border-radius:20px;padding:20px;text-align:center;flex:1;max-width:260px}
+.calc-result b{font-size:32px}
+.search-bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.search-bar input{flex:2;min-width:220px;padding:14px;border-radius:25px;border:1px solid #F59E0B;background:rgba(0,0,0,.25);color:inherit;font-weight:700;outline:none}
+.search-bar select{flex:1;min-width:170px;padding:14px;border-radius:25px;border:1px solid #F59E0B;background:#241200;color:#FDE68A;font-weight:900}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(265px,1fr));gap:20px}
+.card{background:linear-gradient(160deg,rgba(255,255,255,.11),rgba(255,255,255,.03));border:1px solid rgba(253,230,138,.28);border-radius:26px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.4);transition:transform .25s,border-color .25s;backdrop-filter:blur(12px);transform-style:preserve-3d;perspective:1000px;will-change:transform;position:relative}
+.card::before{content:'⭐ الأفضل';position:absolute;top:12px;inset-inline-start:12px;background:#F59E0B;color:#120A00;font-size:11px;font-weight:900;padding:5px 10px;border-radius:20px;z-index:2}
+.card:hover{border-color:#F59E0B;box-shadow:0 30px 60px rgba(245,158,11,.28)}
+.card img{width:100%;height:205px;object-fit:cover;transition:.4s;cursor:pointer;max-width:100%;transform:translateZ(30px)}
+.card:hover img{transform:scale(1.06) translateZ(30px)}
+.card-body{padding:17px;transform:translateZ(20px)}.card-body h3{color:#FFF7ED;font-size:19px}
+.card-body p{color:#FDE68A;opacity:.88;font-size:13px;margin:7px 0;line-height:1.7}
+.meter{height:10px;background:rgba(255,255,255,.12);border-radius:10px;overflow:hidden;margin:9px 0}
+.meter div{height:100%;background:linear-gradient(90deg,#FDE68A,#F59E0B,#EA580C);border-radius:10px;animation:meterGrow 1.2s ease}
+@keyframes meterGrow{from{width:0}}
 .price-row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
-.price{font-size:19px;font-weight:900;color:#FBBF24}
-.qty-ctrl{display:flex;gap:7px;align-items:center;margin:9px 0;font-size:13px}
-.qty-ctrl button{width:29px;height:29px;border-radius:50%;border:1px solid #F59E0B;background:rgba(245,158,11,.15);color:#FDE68A;font-weight:900;cursor:pointer}
-.add{background:linear-gradient(135deg,#F59E0B,#FB923C);color:#120A00;padding:9px 13px;border-radius:16px;font-weight:900;border:none;cursor:pointer;font-size:12px}
-.honey-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
-.hex,.feature{background:rgba(255,255,255,.08);border:1px solid rgba(253,230,138,.3);padding:16px 12px;border-radius:16px;text-align:center}
-.hex b{font-size:13px}.hex span{color:#FDE68A;font-size:11px}
-.feature{text-align:start;line-height:1.7}.feature h3{color:#FBBF24;margin-bottom:6px;font-size:14px}.feature p{font-size:12px}
-.owner{background:linear-gradient(135deg,#92400E,#F59E0B,#FB923C);color:#120A00;border-radius:20px;padding:18px;display:flex;gap:12px;flex-wrap:wrap}
-.owner h2{font-size:19px}.owner p{line-height:1.7;font-weight:700;font-size:13px}
-.avatar{width:64px;height:64px;background:#FFF7ED;border-radius:50%;display:grid;place-items:center;font-size:32px;overflow:hidden;flex-shrink:0}
+.price{font-size:23px;font-weight:900;color:#FBBF24}
+.qty-ctrl{display:flex;gap:8px;align-items:center;margin:11px 0}
+.qty-ctrl button{width:33px;height:33px;border-radius:50%;border:1px solid #F59E0B;background:rgba(245,158,11,.15);color:#FDE68A;font-weight:900;cursor:pointer}
+.add{background:linear-gradient(135deg,#F59E0B,#FB923C);color:#120A00;padding:11px 16px;border-radius:20px;font-weight:900;border:none;cursor:pointer;box-shadow:0 10px 22px rgba(245,158,11,.3);transition:transform .2s}
+.add:hover{transform:scale(1.08) translateZ(10px)}
+.honey-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:14px}
+.hex,.feature{background:linear-gradient(160deg,rgba(255,255,255,.1),rgba(255,255,255,.03));border:1px solid rgba(253,230,138,.3);padding:22px 15px;border-radius:22px;text-align:center;transition:.3s;backdrop-filter:blur(10px)}
+.hex:hover,.feature:hover{transform:translateY(-7px) rotate(-1deg);border-color:#F59E0B;background:rgba(245,158,11,.14)}
+.hex b{color:#FFF7ED}.hex span{color:#FDE68A;font-size:13px}
+.feature{text-align:start;line-height:1.8}.feature h3{color:#FBBF24;margin-bottom:8px}.feature p{color:#FFF7ED;opacity:.9}
+.owner{background:linear-gradient(135deg,#92400E,#F59E0B,#FB923C);color:#120A00;border-radius:28px;padding:26px;display:flex;gap:16px;flex-wrap:wrap;box-shadow:0 25px 55px rgba(245,158,11,.3);position:relative;overflow:hidden}
+.owner::after{content:'🍯';position:absolute;font-size:120px;opacity:.12;inset-inline-end:-10px;bottom:-20px;transform:rotate(-15deg)}
+.owner h2{color:#120A00}.owner p{line-height:1.8;font-weight:700}
+.avatar{width:84px;height:84px;background:#FFF7ED;border-radius:50%;display:grid;place-items:center;font-size:44px;box-shadow:0 15px 30px rgba(0,0,0,.25);overflow:hidden;flex-shrink:0;animation:avatarFloat 3s ease-in-out infinite}
+@keyframes avatarFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
 .avatar img{width:100%;height:100%;object-fit:cover}
-.insta-btn,.wa-btn{display:inline-block;padding:9px 13px;border-radius:20px;text-decoration:none;font-weight:900;margin-top:10px;font-size:12px}
+.insta-btn,.wa-btn{display:inline-block;padding:12px 19px;border-radius:25px;text-decoration:none;font-weight:900;margin-top:12px;transition:.25s}
+.insta-btn:hover,.wa-btn:hover{transform:translateY(-3px) scale(1.04)}
 .insta-btn{background:linear-gradient(45deg,#F58529,#DD2A7B,#8134AF);color:#fff!important}.wa-btn{background:#120A00;color:#FDE68A}
-.delivery,.review-box,.form-box{background:rgba(255,255,255,.07);border:1px solid rgba(253,230,138,.3);border-radius:20px;padding:18px}
-.delivery{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;text-align:center}
-.delivery h3{color:#FBBF24;font-size:14px}.delivery p{font-size:12px}
-.delivery-note{background:rgba(16,185,129,.15);border:1px solid rgba(52,211,153,.55);border-radius:14px;padding:12px;text-align:center;margin-top:12px;color:#A7F3D0;font-weight:900;font-size:12px}
-.review-box{max-width:600px;margin:auto;text-align:center}.stars{color:#FBBF24;font-size:18px;letter-spacing:2px}
-.dots{display:flex;gap:7px;justify-content:center;margin-top:10px}.dots span{width:9px;height:9px;border-radius:50%;background:rgba(253,230,138,.35);cursor:pointer}.dots span.active{background:#F59E0B;transform:scale(1.2)}
-.faq{max-width:680px;margin:auto}.faq-item{background:rgba(255,255,255,.07);border:1px solid rgba(253,230,138,.3);border-radius:14px;margin-bottom:8px}
-.faq-q{padding:13px;cursor:pointer;font-weight:900;display:flex;justify-content:space-between;font-size:13px}
-.faq-a{padding:0 13px 13px;color:#FDE68A;display:none;line-height:1.7;font-size:12px}.faq-item.open .faq-a{display:block}
-.form-box{max-width:600px;margin:auto}
-.form-box label{display:block;font-weight:800;margin:10px 0 5px;color:#FDE68A;font-size:13px}
-.form-box input,.form-box select,.form-box textarea{width:100%;padding:11px;border:1px solid rgba(245,158,11,.55);border-radius:12px;background:rgba(0,0,0,.35);color:#FFF7ED;outline:none;font-size:13px}
-.form-box button{width:100%;background:linear-gradient(135deg,#22C55E,#16A34A);color:#fff;border:none;padding:13px;border-radius:12px;font-weight:900;font-size:14px;margin-top:14px;cursor:pointer}
-#cartDrawer{position:fixed;top:0;inset-inline-start:-350px;width:330px;max-width:92%;height:100%;background:#1D1000;z-index:300;transition:.35s;padding:18px;overflow:auto;border-inline-end:1px solid #F59E0B}
+.delivery,.review-box,.form-box{background:rgba(255,255,255,.07);border:1px solid rgba(253,230,138,.3);border-radius:24px;padding:24px;backdrop-filter:blur(12px)}
+.delivery{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:16px;text-align:center}
+.delivery h3{color:#FBBF24}.delivery p{color:#FFF7ED;opacity:.9}
+.delivery-note{background:rgba(16,185,129,.15);border:1px solid rgba(52,211,153,.55);border-radius:16px;padding:16px;text-align:center;margin-top:16px;color:#A7F3D0;font-weight:900}
+.review-box{max-width:650px;margin:auto;text-align:center}.stars{color:#FBBF24;font-size:22px;letter-spacing:3px}
+.dots{display:flex;gap:8px;justify-content:center;margin-top:12px}.dots span{width:10px;height:10px;border-radius:50%;background:rgba(253,230,138,.35);cursor:pointer}.dots span.active{background:#F59E0B;transform:scale(1.3)}
+.faq{max-width:720px;margin:auto}.faq-item{background:rgba(255,255,255,.07);border:1px solid rgba(253,230,138,.3);border-radius:16px;margin-bottom:10px}
+.faq-q{padding:16px;cursor:pointer;font-weight:900;display:flex;justify-content:space-between;color:#FFF7ED}
+.faq-a{padding:0 16px 16px;color:#FDE68A;display:none;line-height:1.8}.faq-item.open .faq-a{display:block}
+.form-box{max-width:660px;margin:auto}
+.form-box label{display:block;font-weight:800;margin:13px 0 6px;color:#FDE68A}
+.form-box input,.form-box select,.form-box textarea{width:100%;padding:14px;border:1px solid rgba(245,158,11,.55);border-radius:14px;background:rgba(0,0,0,.35);color:#FFF7ED;outline:none}
+.form-box button{width:100%;background:linear-gradient(135deg,#22C55E,#16A34A);color:#fff;border:none;padding:16px;border-radius:14px;font-weight:900;font-size:16px;margin-top:16px;cursor:pointer;animation:pulseBtn 2.5s infinite}
+#cartDrawer{position:fixed;top:0;inset-inline-start:-370px;width:345px;max-width:92%;height:100%;background:#1D1000;z-index:300;transition:.35s;padding:22px;overflow:auto;color:#FFF7ED;border-inline-end:1px solid #F59E0B;box-shadow:25px 0 60px rgba(0,0,0,.6)}
 #cartDrawer.open{inset-inline-start:0}
-#overlay{position:fixed;inset:0;background:rgba(0,0,0,.65);display:none;z-index:250}#overlay.show{display:block}
-.cart-item{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid rgba(253,230,138,.2);font-size:13px}
-.free-box{background:rgba(245,158,11,.12);border:1px solid rgba(245,158,11,.5);border-radius:14px;padding:11px;margin:12px 0;font-size:12px}
-footer{background:#0B0500;color:#FDE68A;padding:24px 4%;text-align:center;border-top:1px solid rgba(245,158,11,.4);font-size:12px;line-height:1.8}
-.wa-float{position:fixed;bottom:14px;inset-inline-end:14px;width:48px;height:48px;background:#25D366;border-radius:50%;display:grid;place-items:center;font-size:24px;z-index:300;text-decoration:none}
-.reveal{opacity:0;transform:translateY(20px);transition:.6s}.reveal.show{opacity:1;transform:none}
-#toast{position:fixed;bottom:70px;inset-inline-end:14px;background:#120A00;color:#FDE68A;border:1px solid #F59E0B;padding:11px 14px;border-radius:14px;font-weight:900;z-index:600;opacity:0;transition:.3s;font-size:12px}
-/* ليل و صباح - كيفما هو، ما بدلت فيه والو */
+#overlay{position:fixed;inset:0;background:rgba(0,0,0,.65);backdrop-filter:blur(4px);display:none;z-index:250}#overlay.show{display:block}
+.cart-item{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid rgba(253,230,138,.2)}
+footer{background:#0B0500;color:#FDE68A;padding:32px 4%;text-align:center;border-top:1px solid rgba(245,158,11,.4)}
+.wa-float{position:fixed;bottom:18px;inset-inline-end:16px;width:58px;height:58px;background:#25D366;border-radius:50%;display:grid;place-items:center;font-size:30px;z-index:300;text-decoration:none;box-shadow:0 15px 35px rgba(37,211,102,.45);animation:float 2.5s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.reveal{opacity:0;transform:translateY(28px);transition:.7s ease}.reveal.show{opacity:1;transform:none}
+#toast{position:fixed;bottom:92px;inset-inline-end:16px;background:#120A00;color:#FDE68A;border:1px solid #F59E0B;padding:14px 18px;border-radius:18px;font-weight:900;z-index:600;opacity:0;transform:translateY(15px);transition:.35s;pointer-events:none;box-shadow:0 20px 45px rgba(0,0,0,.45)}
+.honey-3d{position:absolute;top:70px;inset-inline-start:48%;width:62px;height:80px;background:linear-gradient(135deg,#FDE68A,#F59E0B,#EA580C);border-radius:50% 50% 50% 50% / 60% 60% 40% 40%;box-shadow:0 20px 40px rgba(245,158,11,.5), inset -10px -10px 20px rgba(146,64,14,.5), inset 10px 10px 20px rgba(255,255,255,.4);animation:honey3d 4s ease-in-out infinite;z-index:1}
+.honey-3d::before{content:'';position:absolute;top:8px;inset-inline-start:12px;width:20px;height:30px;background:rgba(255,255,255,.6);border-radius:50%;transform:rotate(-20deg)}
+@keyframes honey3d{0%,100%{transform:rotateY(0deg) rotateX(0deg) translateY(0)}25%{transform:rotateY(20deg) rotateX(10deg) translateY(-12px)}50%{transform:rotateY(0deg) rotateX(-10deg) translateY(-6px)}75%{transform:rotateY(-20deg) rotateX(10deg) translateY(-14px)}}
+.bee-3d{position:fixed;bottom:90px;inset-inline-start:18px;font-size:46px;z-index:200;animation:bee3d 6s ease-in-out infinite;filter:drop-shadow(0 10px 15px rgba(0,0,0,.4));pointer-events:none}
+@keyframes bee3d{0%,100%{transform:translate(0,0) rotateY(0deg) scale(1)}25%{transform:translate(28px,-22px) rotateY(20deg) scale(1.15)}50%{transform:translate(55px,0) rotateY(0deg) scale(1)}75%{transform:translate(28px,18px) rotateY(-20deg) scale(.95)}}
+.float-jar{position:absolute;font-size:52px;animation:floatJar 5s ease-in-out infinite;filter:drop-shadow(0 15px 20px rgba(0,0,0,.4));z-index:1}
+@keyframes floatJar{0%,100%{transform:translateY(0) rotate(-8deg) rotateY(0deg)}50%{transform:translateY(-16px) rotate(8deg) rotateY(25deg)}}
+.confetti{position:fixed;width:10px;height:14px;z-index:800;pointer-events:none;border-radius:2px;animation:fallConfetti 1.2s ease-in forwards}
+@keyframes fallConfetti{to{transform:translateY(320px) rotate(720deg);opacity:0}}
+*{max-width:100%}
+/* ليل و صباح - كيفما هو، ما بدلت والو */
 body.light{background:#FFFEF5;color:#451A03}
 body.light::before{background:linear-gradient(180deg,#FFFEF5,#FFF3D6 50%,#FFFEF5)}
 body.light header{background:#fff;border-bottom:2px solid #F59E0B}
@@ -147,7 +178,7 @@ body.light footer{background:#451A03;color:#FDE68A}
 body.light .stat{background:#fff}
 body.light .stat span{color:#92400E!important;font-weight:800}
 body.light .review-box{color:#451A03}
-/* التيليفون صغير وقياسو فقط */
+/* التيليفون صغير وقياسو فقط - ما نقصت والو آخر */
 @media(max-width:600px){
   html,body{overflow-x:hidden!important;width:100%}
   .wrap{padding:0 10px!important;overflow-x:hidden}
@@ -216,9 +247,10 @@ body.light .review-box{color:#451A03}
 </style>
 </head>
 <body>
-<div class="announce">🚚 التوصيل إلى المغرب كاملًا • 💵 الدفع عند الاستلام • 🛡️ ضمان الجودة • 🍯 عسل حر 100% طبيعي</div>
+<div class="announce">🚚 التوصيل إلى المغرب كاملًا &nbsp;•&nbsp; 💵 الدفع عند الاستلام &nbsp;•&nbsp; 🛡️ ضمان الجودة &nbsp;•&nbsp; 🍯 عسل حر 100% طبيعي</div>
 <div class="honey-drip"></div><div id="overlay" onclick="toggleCart(false)"></div>
 <a class="wa-float" href="https://wa.me/212638707053?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%B9%D8%AB%D9%85%D8%A7%D9%86%D8%8C%20%D8%A8%D8%BA%D9%8A%D8%AA%20%D9%86%D8%B3%D9%88%D9%84%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%B9%D8%B3%D9%84%D8%8C%20%D8%B9%D8%A7%D9%81%D8%A7%D9%83%20%F0%9F%8D%AF" target="_blank">💬</a>
+<div class="bee-3d">🐝</div>
 <div class="wrap">
 <header>
 <div class="logo">🍯 <span data-i18n="brand"></span><br><span data-i18n="brandSub"></span></div>
@@ -229,74 +261,76 @@ body.light .review-box{color:#451A03}
 <a href="#order" class="btn" data-i18n="orderNow"></a>
 </div>
 </header>
-<div id="cartDrawer"><h2>🛒 <span data-i18n="cartTitle"></span></h2><div id="cartItems" style="margin:12px 0"></div><hr>
-<div style="display:flex;justify-content:space-between;font-weight:900;margin:12px 0"><span data-i18n="total"></span><span id="cartTotal"></span></div>
-<div class="free-box"><b id="freeText"></b><div class="meter"><div id="freeBar" style="width:0%"></div></div></div>
-<button onclick="checkout()" style="width:100%;background:#25D366;color:#fff;border:none;padding:12px;border-radius:11px;font-weight:900;cursor:pointer" data-i18n="checkout"></button>
-<button onclick="cart=[];updateCart()" style="width:100%;padding:9px;border-radius:11px;margin-top:7px;background:#FFF7ED;color:#120A00;border:none;cursor:pointer" data-i18n="clear"></button>
-<button onclick="toggleCart(false)" style="width:100%;background:rgba(245,158,11,.15);color:#D97706;border:1px solid #F59E0B;padding:9px;border-radius:11px;margin-top:7px;cursor:pointer" data-i18n="close"></button></div>
-<div class="marquee"><span>🍯 عسل حر 100% طبيعي • 🏪 محل في طنجة و محل في أرفود • 🚚 التوصيل إلى المغرب كاملًا • 💵 الدفع عند الاستلام • 📸 @honey_drops3 • </span></div>
-<section class="hero">
+<div id="cartDrawer"><h2>🛒 <span data-i18n="cartTitle"></span></h2><div id="cartItems" style="margin:15px 0"></div><hr>
+<div style="display:flex;justify-content:space-between;font-weight:900;margin:15px 0"><span data-i18n="total"></span><span id="cartTotal"></span></div>
+<button onclick="checkout()" style="width:100%;background:#25D366;color:#fff;border:none;padding:14px;border-radius:12px;font-weight:900;cursor:pointer" data-i18n="checkout"></button>
+<button onclick="cart=[];updateCart()" style="width:100%;padding:10px;border-radius:12px;margin-top:8px;background:#FFF7ED;color:#120A00;border:none;cursor:pointer" data-i18n="clear"></button>
+<button onclick="toggleCart(false)" style="width:100%;background:rgba(245,158,11,.15);color:#D97706;border:1px solid #F59E0B;padding:10px;border-radius:12px;margin-top:8px;cursor:pointer" data-i18n="close"></button></div>
+<div class="marquee"><span>🍯 عسل حر 100% طبيعي &nbsp;•&nbsp; 🏪 محل في طنجة و محل في أرفود &nbsp;•&nbsp; 🚚 التوصيل إلى المغرب كاملًا &nbsp;•&nbsp; 💵 الدفع عند الاستلام &nbsp;•&nbsp; 📸 @honey_drops3 &nbsp;•&nbsp; 🍯 عسل حر 100% طبيعي &nbsp;•&nbsp; 🏪 محل في طنجة و محل في أرفود &nbsp;•&nbsp; 🚚 التوصيل إلى المغرب كاملًا &nbsp;•&nbsp;</span></div>
+<section class="hero"><div class="bee-fly">🐝</div><div class="bee-fly" style="animation-delay:3s;top:60px">🐝</div>
+<div class="honey-3d"></div>
+<div class="float-jar" style="top:15px;inset-inline-end:6%">🍯</div>
+<div class="float-jar" style="bottom:15px;inset-inline-start:6%;animation-delay:1.5s">🐝</div>
 <div class="hero-text"><span class="badge" data-i18n="badge"></span>
 <h1><span data-i18n="hero1"></span><br><span data-i18n="hero2"></span></h1><p data-i18n="heroText"></p>
 <div class="hero-btns"><a class="btn-gold" href="#miel" data-i18n="seeHoney"></a><a class="btn-white" href="#quiz" data-i18n="quizBtn"></a></div>
-<p style="margin-top:12px;font-size:12px">⭐ <bdi dir="ltr">4.9</bdi> • <span id="clientCount">0</span>+ <span data-i18n="clients"></span> • 📞 <bdi dir="ltr">+212 6 38 70 70 53</bdi> • <bdi dir="ltr">@honey_drops3</bdi></p>
+<p style="margin-top:15px">⭐ <bdi dir="ltr">4.9</bdi> • <span id="clientCount">0</span>+ <span data-i18n="clients"></span> • 📞 <bdi dir="ltr">+212 6 38 70 70 53</bdi> • <bdi dir="ltr">@honey_drops3</bdi></p>
 <div class="stats"><div class="stat"><b><span id="statClients">0</span>+</b><span data-i18n="clients"></span></div><div class="stat"><b>8</b><span data-i18n="statTypes"></span></div><div class="stat"><b>4.9 ⭐</b><span data-i18n="statRate"></span></div><div class="stat"><b>2 🏪</b><span data-i18n="statShops"></span></div></div>
 <div class="guarantee" data-i18n="guarantee"></div></div>
-<div class="hero-img"><img src="daghmos-kbir.jpg" onclick="openModal(2)"><h3 id="heroTitle"></h3><p data-i18n="heroCardText" style="color:#D97706;font-size:12px"></p><p id="heroPrice" style="font-size:22px;font-weight:900;color:#F59E0B"></p></div>
+<div class="hero-img"><img src="daghmos-kbir.jpg" onclick="openModal(2)"><h3 id="heroTitle" style="margin-top:10px"></h3><p data-i18n="heroCardText" style="color:#D97706"></p><p id="heroPrice" style="font-size:28px;font-weight:900;color:#F59E0B"></p></div>
 </section>
 <section class="section" id="quiz"><div class="quiz"><h2 data-i18n="quizTitle"></h2><p data-i18n="quizSub"></p><div id="quizBtns"></div><div id="quizResult"></div></div></section>
 <section class="section" style="padding-top:0"><div class="calc"><div class="calc-box"><h2 data-i18n="calcTitle"></h2><p data-i18n="calcSub"></p>
-<label style="display:block;margin-top:12px;font-size:13px"><span data-i18n="howManyKg"></span> <b id="kiloLabel"></b></label>
+<label style="display:block;margin-top:15px"><span data-i18n="howManyKg"></span> <b id="kiloLabel"></b></label>
 <input type="range" id="kiloRange" min="0.5" max="5" step="0.5" value="1" oninput="calcPrice()">
 <select id="calcProduct" onchange="calcPrice()" style="width:100%;padding:9px;border-radius:10px;border:none"></select></div>
-<div class="calc-result"><small data-i18n="total"></small><br><b id="calcTotal"></b><br><button onclick="addCalcToCart()" style="background:#451A03;color:#fff;border:none;padding:9px 16px;border-radius:18px;margin-top:9px;font-weight:800;cursor:pointer;font-size:12px" data-i18n="addCart"></button></div></div></section>
-<section class="section" style="padding-top:0"><h2 data-i18n="whyTitle"></h2><div class="honey-grid" id="benefits" style="margin-top:14px"></div></section>
+<div class="calc-result"><small data-i18n="total"></small><br><b id="calcTotal"></b><br><button onclick="addCalcToCart()" style="background:#451A03;color:#fff;border:none;padding:10px 20px;border-radius:20px;margin-top:10px;font-weight:800;cursor:pointer" data-i18n="addCart"></button></div></div></section>
+<section class="section" style="padding-top:0"><h2 data-i18n="whyTitle"></h2><div class="honey-grid" id="benefits" style="margin-top:18px"></div></section>
 <section class="section" id="miel" style="padding-top:0"><h2 data-i18n="productsTitle"></h2><p class="sub" data-i18n="productsSub"></p>
 <div class="search-bar"><input id="searchInput" oninput="renderProducts()" placeholder="🔍 ابحث: الزعتر، السدر، الدغموس...">
 <select id="sortSelect" onchange="renderProducts()"><option value="default" data-i18n="sortDefault">الترتيب: الأفضل</option><option value="low" data-i18n="sortLow">الثمن: من الأرخص</option><option value="high" data-i18n="sortHigh">الثمن: من الأغلى</option><option value="strong" data-i18n="sortStrong">القوة: من الأقوى</option></select></div>
-<div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px"><button class="lang-btn" onclick="filterMiel('all')" data-i18n="all"></button><button class="lang-btn" onclick="filterMiel(330)"><bdi dir="ltr">330</bdi></button><button class="lang-btn" onclick="filterMiel(220)"><bdi dir="ltr">220</bdi></button><button class="lang-btn" onclick="filterMiel(110)"><bdi dir="ltr">110</bdi></button></div>
+<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px"><button class="lang-btn" onclick="filterMiel('all')" data-i18n="all"></button><button class="lang-btn" onclick="filterMiel(330)"><bdi dir="ltr">330</bdi></button><button class="lang-btn" onclick="filterMiel(220)"><bdi dir="ltr">220</bdi></button><button class="lang-btn" onclick="filterMiel(110)"><bdi dir="ltr">110</bdi></button></div>
 <div class="grid" id="productGrid"></div></section>
 <section class="section" style="padding-top:0"><h2 data-i18n="featuresTitle"></h2><p class="sub" data-i18n="featuresSub"></p><div class="grid" id="featuresGrid"></div></section>
 <section class="section" style="padding-top:0"><h2 style="text-align:center" data-i18n="reviewsTitle"></h2>
-<div class="review-box"><div class="stars">★★★★★</div><p id="reviewText" style="margin:10px 0;font-size:13px"></p><b id="reviewName" style="font-size:13px"></b>
+<div class="review-box"><div class="stars">★★★★★</div><p id="reviewText" style="margin:12px 0"></p><b id="reviewName"></b>
 <div class="dots"><span class="active" onclick="showReview(0)"></span><span onclick="showReview(1)"></span><span onclick="showReview(2)"></span></div></div></section>
 <section class="section" style="padding-top:0"><div class="owner"><div class="avatar"><img src="honey-drops-logo.jpg" alt="Honey Drops" onerror="this.parentElement.innerHTML='🍯'"></div>
-<div style="flex:1;min-width:220px"><h2><span data-i18n="manager"></span>: <bdi dir="ltr">@0tm7ane8</bdi> 💛</h2>
+<div style="flex:1;min-width:240px"><h2><span data-i18n="manager"></span>: <bdi dir="ltr">@0tm7ane8</bdi> 💛</h2>
 <p><b>Honey Drops - <span data-i18n="brand"></span></b></p><p data-i18n="ownerText"></p><p>📍 <span data-i18n="city"></span> | 📞 <bdi dir="ltr">+212 6 38 70 70 53</bdi></p>
-<p style="background:#120A00;color:#FDE68A;display:inline-block;padding:6px 11px;border-radius:16px;margin-top:6px;font-size:12px" data-i18n="twoShops"></p><br>
+<p style="background:#120A00;color:#FDE68A;display:inline-block;padding:8px 14px;border-radius:20px;margin-top:6px" data-i18n="twoShops"></p><br>
 <a class="insta-btn" href="https://www.instagram.com/honey_drops3/" target="_blank">📸 Instagram <bdi dir="ltr">@honey_drops3</bdi></a>
 <a class="insta-btn" href="https://www.instagram.com/0tm7ane8/" target="_blank" style="background:#120A00">📸 <bdi dir="ltr">@0tm7ane8</bdi></a>
 <a class="wa-btn" href="https://wa.me/212638707053" target="_blank" data-i18n="talkOtmane"></a></div></div></section>
-<section class="section" style="padding-top:0"><div style="background:linear-gradient(135deg,#92400E,#F59E0B,#FB923C);border-radius:20px;padding:18px;text-align:center">
-<h2 style="color:#120A00;font-size:19px" data-i18n="instaTitle"></h2><p style="color:#120A00;font-weight:800;margin:8px 0;font-size:12px" data-i18n="instaSub"></p>
-<a href="https://www.instagram.com/honey_drops3/" target="_blank" style="display:inline-block;background:linear-gradient(45deg,#F58529,#DD2A7B,#8134AF);color:#fff;padding:10px 18px;border-radius:22px;text-decoration:none;font-weight:900;margin:4px;font-size:12px">📸 <bdi dir="ltr">@honey_drops3</bdi></a>
-<a href="https://www.instagram.com/0tm7ane8/" target="_blank" style="display:inline-block;background:#120A00;color:#FDE68A;padding:10px 18px;border-radius:22px;text-decoration:none;font-weight:900;margin:4px;font-size:12px">📸 <bdi dir="ltr">@0tm7ane8</bdi></a>
-<p style="color:#120A00;font-weight:800;margin-top:10px;font-size:12px" data-i18n="instaNote"></p></div></section>
+<section class="section" style="padding-top:0"><div style="background:linear-gradient(135deg,#92400E,#F59E0B,#FB923C);border-radius:28px;padding:26px;text-align:center">
+<h2 style="color:#120A00" data-i18n="instaTitle"></h2><p style="color:#120A00;font-weight:800;margin:10px 0" data-i18n="instaSub"></p>
+<a href="https://www.instagram.com/honey_drops3/" target="_blank" style="display:inline-block;background:linear-gradient(45deg,#F58529,#DD2A7B,#8134AF);color:#fff;padding:14px 26px;border-radius:30px;text-decoration:none;font-weight:900;margin:6px">📸 <bdi dir="ltr">@honey_drops3</bdi></a>
+<a href="https://www.instagram.com/0tm7ane8/" target="_blank" style="display:inline-block;background:#120A00;color:#FDE68A;padding:14px 26px;border-radius:30px;text-decoration:none;font-weight:900;margin:6px">📸 <bdi dir="ltr">@0tm7ane8</bdi></a>
+<p style="color:#120A00;font-weight:800;margin-top:12px" data-i18n="instaNote"></p></div></section>
 <section class="section" style="padding-top:0"><h2 data-i18n="deliveryTitle"></h2><p class="sub" data-i18n="deliverySub"></p>
 <div class="delivery" id="deliveryGrid"></div><div class="delivery-note" data-i18n="deliveryNote"></div></section>
-<section class="section" style="padding-top:0"><h2 style="text-align:center" data-i18n="faqTitle"></h2><div class="faq" id="faqGrid" style="margin-top:14px"></div></section>
+<section class="section" style="padding-top:0"><h2 style="text-align:center" data-i18n="faqTitle"></h2><div class="faq" id="faqGrid" style="margin-top:18px"></div></section>
 <section class="section" id="order" style="padding-top:0"><h2 style="text-align:center" data-i18n="orderTitle"></h2><p class="sub" style="text-align:center" data-i18n="orderSub"></p>
 <div class="form-box"><label data-i18n="name"></label><input id="nom"><label data-i18n="phone"></label><input id="tel" placeholder="06 XX XX XX XX" dir="ltr" style="text-align:left">
 <label data-i18n="cityLabel"></label><select id="ville"></select><label data-i18n="address"></label><textarea id="adresse" rows="2"></textarea>
-<button onclick="commander()" data-i18n="orderWa"></button><p style="text-align:center;opacity:.7;margin-top:9px;font-size:12px" data-i18n="replyFast"></p></div></section>
+<button onclick="commander()" data-i18n="orderWa"></button><p style="text-align:center;opacity:.7;margin-top:10px" data-i18n="replyFast"></p></div></section>
 <footer><b>🍯 Honey Drops - <span data-i18n="brand"></span></b><p data-i18n="footerText"></p>
 <p><span data-i18n="manager"></span>: <bdi dir="ltr">@0tm7ane8</bdi> | 📸 <bdi dir="ltr">@honey_drops3</bdi> | 📞 <bdi dir="ltr">+212 6 38 70 70 53</bdi></p><p>© <bdi dir="ltr">2026</bdi> Honey Drops - <bdi dir="ltr">@honey_drops3</bdi></p></footer>
 </div>
-<div id="modal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.72);z-index:500;place-items:center;padding:12px" onclick="if(event.target===this)this.style.display='none'">
-<div style="background:#1D1000;color:#FFF7ED;max-width:480px;width:100%;border-radius:20px;overflow:hidden;border:1px solid #F59E0B">
-<img id="modalImg" style="width:100%;height:220px;object-fit:cover">
-<div style="padding:16px"><h2 id="modalTitle" style="font-size:18px"></h2><p id="modalDesc" style="color:#FDE68A;line-height:1.7;margin:8px 0;font-size:13px"></p><div class="meter"><div id="modalMeter"></div></div><p id="modalPrice" style="font-size:20px;font-weight:900;color:#FBBF24;margin:10px 0"></p><button id="modalAdd" class="add" style="width:100%;padding:12px;font-size:13px"></button><button onclick="document.getElementById('modal').style.display='none'" style="width:100%;padding:10px;margin-top:7px;border-radius:16px;border:1px solid #F59E0B;background:transparent;color:#FDE68A;font-weight:900;cursor:pointer;font-size:12px" data-i18n="close"></button></div>
+<div id="modal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.72);backdrop-filter:blur(8px);z-index:500;place-items:center;padding:16px" onclick="if(event.target===this)this.style.display='none'">
+<div style="background:#1D1000;color:#FFF7ED;max-width:520px;width:100%;border-radius:28px;overflow:hidden;border:1px solid #F59E0B;box-shadow:0 30px 80px rgba(0,0,0,.6)">
+<img id="modalImg" style="width:100%;height:260px;object-fit:cover">
+<div style="padding:22px"><h2 id="modalTitle"></h2><p id="modalDesc" style="color:#FDE68A;line-height:1.8;margin:10px 0"></p><div class="meter"><div id="modalMeter"></div></div><p id="modalPrice" style="font-size:26px;font-weight:900;color:#FBBF24;margin:12px 0"></p><button id="modalAdd" class="add" style="width:100%;padding:15px;font-size:16px"></button><button onclick="document.getElementById('modal').style.display='none'" style="width:100%;padding:12px;margin-top:8px;border-radius:20px;border:1px solid #F59E0B;background:transparent;color:#FDE68A;font-weight:900;cursor:pointer" data-i18n="close"></button></div>
 </div></div>
 <div id="toast"></div>
 <script>
 let lang='ar',cart=[],currentFilter='all',ri=0;
 const PHONE='<bdi dir="ltr">+212 6 38 70 70 53</bdi>';
 const T={
-ar:{dir:'rtl',cur:'درهم',kg:'كيلوغرام',brand:'منتجات مغربية طبيعية',brandSub:'طبيعي 100%',cart:'السلة',orderNow:'اطلب الآن 🍯',cartTitle:'سلة التسوق',total:'المجموع:',checkout:'الطلب عبر واتساب 💬',clear:'إفراغ السلة',close:'إغلاق ✕',badge:'🍯 عسل حر 100% طبيعي - من محلنا في طنجة و أرفود',hero1:'عسل حر 100% طبيعي',hero2:'8 أنواع طبيعية.',heroText:'عسل حر 100% طبيعي، بدون سكر مضاف. من محلنا في طنجة مباشرة إليك، وعندنا محل في أرفود، والتوصيل إلى المغرب كاملًا.',seeHoney:'شاهد العسل ↓',quizBtn:'اختر عسلك 🐝',clients:'عميل',statTypes:'أنواع عسل',statRate:'تقييم الزبناء',statShops:'محلاتنا',guarantee:'🛡️ ضمان الجودة: إذا لم يعجبك العسل، نعيد إليك مالك',heroCardText:'الأقوى - للمناعة والطاقة',quizTitle:'🐝 أي عسل يناسبك؟',quizSub:'اختر هدفك وسنقترح عليك النوع المناسب',calcTitle:'⚖️ احسب كم ستدفع',calcSub:'حرّك المؤشر وشاهد الثمن مباشرة',howManyKg:'كم كيلوغرام تريد؟',addCart:'أضف إلى السلة 🛒',whyTitle:'🍯 لماذا عسلنا مختلف؟',productsTitle:'أنواع العسل لدينا - 8 أنواع 🍯',productsSub:'ابحث، رتّب، واختر العسل، وشاهد قوة كل نوع',all:'الكل - 8',sortDefault:'الترتيب: الأفضل',sortLow:'الثمن: من الأرخص',sortHigh:'الثمن: من الأغلى',sortStrong:'القوة: من الأقوى',featuresTitle:'🍯 خصائص العسل ونصائح ذهبية',featuresSub:'النقاء، الحفظ، الاستعمال، والوصفات',reviewsTitle:'⭐ ماذا قالوا عنا؟',manager:'المسير',ownerText:'أنا عثمان، مسير Honey Drops. أبيع عسلًا حرًا 100% طبيعي من محلنا في طنجة، وعندنا محل في أرفود.',city:'طنجة و أرفود - المغرب',twoShops:'🏪 عندنا محل في طنجة و محل في أرفود',talkOtmane:'تحدث مع عثمان على واتساب 💬',instaTitle:'تابعنا على إنستغرام',instaSub:'لي بغا يتواصل معنا في صفحتنا، كنجاوبو فيها بحال واتساب',instaNote:'كنجاوبو في إنستغرام بنفس السرعة: @honey_drops3 و @0tm7ane8',deliveryTitle:'🚚 التوصيل إلى المغرب كاملًا',deliverySub:'نرسل إلى جميع المدن والقرى المغربية، والدفع عند الاستلام',deliveryNote:'📦 عندنا محل في طنجة و محل في أرفود، وأينما كنت في المغرب، عسلك يصلك إلى باب منزلك',faqTitle:'❓ الأسئلة الشائعة',orderTitle:'اطلب عسلك 🍯',orderSub:'املأ الاستمارة وسنتصل بك',name:'الاسم:',phone:'الهاتف:',cityLabel:'المدينة:',address:'العنوان:',orderWa:'الطلب عبر واتساب 🍯 - '+PHONE,replyFast:'سيرد عليك عثمان في أقل من 5 دقائق',footerText:'طبيعي 100% • محلنا في طنجة و أرفود • المغرب',empty:'السلة فارغة - أضف عسلاً 🍯',qty:'الكمية',add:'+ السلة 🛒',addHalf:'أضف 0.5 كيلوغرام',noHalf:'لا يتوفر بحجم 0.5 كيلوغرام',strength:'القوة',hello:'السلام عليكم عثمان، بغيت نسول على العسل، عافاك 🍯',quizResult:'نقترح عليك:',morning:'☀️ الصباح',night:'🌙 الليل',free:'🚚 التوصيل المجاني عند 500 درهم',freeDone:'🎉 مبروك! التوصيل مجاني',freeLeft:'🚚 بقي لك',noResult:'🍯 لا توجد نتيجة، جرّب كلمة أخرى'},
-fr:{dir:'ltr',cur:'DH',kg:'Kg',brand:'Natural Moroccan Products',brandSub:'Bio 100%',cart:'Panier',orderNow:'Commander 🍯',cartTitle:'Votre panier',total:'Total :',checkout:'Commander sur WhatsApp 💬',clear:'Vider le panier',close:'Fermer ✕',badge:'🍯 Miel pur 100% naturel - Boutique à Tanger et Erfoud',hero1:'Miel pur 100% naturel',hero2:'8 types naturels.',heroText:'Miel pur 100% naturel, sans sucre ajouté. De notre boutique à Tanger, et nous avons aussi une boutique à Erfoud, livraison dans tout le Maroc.',seeHoney:'Voir le miel ↓',quizBtn:'Choisissez votre miel 🐝',clients:'clients',statTypes:'types de miel',statRate:'note clients',statShops:'nos boutiques',guarantee:'🛡️ Garantie qualité : satisfait ou remboursé',heroCardText:"Le plus puissant - immunité et énergie",quizTitle:'🐝 Quel miel vous convient ?',quizSub:'Choisissez votre objectif',calcTitle:'⚖️ Calculez votre prix',calcSub:'Déplacez le curseur',howManyKg:'Combien de kilos ?',addCart:'Ajouter au panier 🛒',whyTitle:'🍯 Pourquoi notre miel ?',productsTitle:'Nos miels - 8 types 🍯',productsSub:'Recherchez, triez et choisissez',all:'Tous - 8',sortDefault:'Tri : Meilleurs',sortLow:'Prix : croissant',sortHigh:'Prix : décroissant',sortStrong:'Force : plus fort',featuresTitle:'🍯 Propriétés du miel et conseils',featuresSub:'Pureté, conservation, usage et recettes',reviewsTitle:'⭐ Avis clients',manager:'Gérant',ownerText:"Je suis Otmane, gérant de Honey Drops. Miel pur 100% naturel, de notre boutique à Tanger, et nous avons aussi une boutique à Erfoud.",city:'Tanger et Erfoud - Maroc',twoShops:'🏪 Nous avons une boutique à Tanger et une à Erfoud',talkOtmane:'Parler à Otmane sur WhatsApp 💬',instaTitle:'Suivez-nous sur Instagram',instaSub:'Pour nous contacter sur notre page, nous répondons aussi vite que sur WhatsApp',instaNote:'Nous répondons sur Instagram aussi vite : @honey_drops3 et @0tm7ane8',deliveryTitle:'🚚 Livraison dans tout le Maroc',deliverySub:'Toutes les villes et villages du Maroc, paiement à la livraison',deliveryNote:'📦 Nous avons une boutique à Tanger et une à Erfoud, et partout au Maroc, votre miel arrive chez vous',faqTitle:'❓ Questions fréquentes',orderTitle:'Commandez votre miel 🍯',orderSub:'Remplissez le formulaire',name:'Nom :',phone:'Téléphone :',cityLabel:'Ville :',address:'Adresse :',orderWa:'Commander sur WhatsApp 🍯 - '+PHONE,replyFast:'Otmane répond en moins de 5 minutes',footerText:'Bio 100% • Boutique à Tanger et Erfoud • Maroc',empty:'Panier vide 🍯',qty:'Qté',add:'+ Panier 🛒',addHalf:'Ajouter 0.5 Kg',noHalf:'Non disponible en 0.5 Kg',strength:'Force',hello:'Bonjour Otmane, je veux me renseigner sur le miel, svp 🍯',quizResult:'Nous vous recommandons :',morning:'☀️ Jour',night:'🌙 Nuit',free:'🚚 Livraison gratuite dès 500 DH',freeDone:'🎉 Livraison gratuite !',freeLeft:'🚚 Il vous reste',noResult:'🍯 Aucun résultat, essayez un autre mot'},
-en:{dir:'ltr',cur:'MAD',kg:'Kg',brand:'Natural Moroccan Products',brandSub:'100% Organic',cart:'Cart',orderNow:'Order now 🍯',cartTitle:'Your cart',total:'Total:',checkout:'Order on WhatsApp 💬',clear:'Clear cart',close:'Close ✕',badge:'🍯 Pure honey 100% natural - Shop in Tangier and Erfoud',hero1:'Pure honey 100% natural',hero2:'8 natural types.',heroText:'Pure honey 100% natural, no added sugar. From our shop in Tangier, and we also have a shop in Erfoud, delivery to all Morocco.',seeHoney:'See honey ↓',quizBtn:'Choose your honey 🐝',clients:'clients',statTypes:'honey types',statRate:'client rating',statShops:'our shops',guarantee:'🛡️ Quality guarantee: love it or money back',heroCardText:'The strongest - immunity & energy',quizTitle:'🐝 Which honey suits you?',quizSub:'Choose your goal',calcTitle:'⚖️ Calculate your price',calcSub:'Move the slider',howManyKg:'How many kilos?',addCart:'Add to cart 🛒',whyTitle:'🍯 Why our honey?',productsTitle:'Our honey - 8 types 🍯',productsSub:'Search, sort and choose',all:'All - 8',sortDefault:'Sort: Best',sortLow:'Price: Low to high',sortHigh:'Price: High to low',sortStrong:'Strength: Strongest',featuresTitle:'🍯 Honey properties & golden tips',featuresSub:'Purity, storage, use and recipes',reviewsTitle:'⭐ What clients say',manager:'Manager',ownerText:'I am Otmane, manager of Honey Drops. 100% natural honey, from our shop in Tangier, and we also have a shop in Erfoud.',city:'Tangier and Erfoud - Morocco',twoShops:'🏪 We have a shop in Tangier and a shop in Erfoud',talkOtmane:'Talk to Otmane on WhatsApp 💬',instaTitle:'Follow us on Instagram',instaSub:'Contact us on our page, we reply as fast as on WhatsApp',instaNote:'We reply on Instagram as fast : @honey_drops3 and @0tm7ane8',deliveryTitle:'🚚 Delivery to all Morocco',deliverySub:'All Moroccan cities and villages, cash on delivery',deliveryNote:'📦 We have a shop in Tangier and a shop in Erfoud, and wherever you are in Morocco, your honey reaches your door',faqTitle:'❓ Frequently asked questions',orderTitle:'Order your honey 🍯',orderSub:'Fill the form and we will call you',name:'Name:',phone:'Phone:',cityLabel:'City:',address:'Address:',orderWa:'Order on WhatsApp 🍯 - '+PHONE,replyFast:'Otmane replies in under 5 minutes',footerText:'100% Organic • Shop in Tangier and Erfoud • Morocco',empty:'Cart is empty 🍯',qty:'Qty',add:'+ Cart 🛒',addHalf:'Add 0.5 Kg',noHalf:'Not available in 0.5 Kg',strength:'Strength',hello:'Hello Otmane, I want to ask about the honey, please 🍯',quizResult:'We recommend:',morning:'☀️ Morning',night:'🌙 Night',free:'🚚 Free delivery from 500 MAD',freeDone:'🎉 Free delivery!',freeLeft:'🚚 You need',noResult:'🍯 No result, try another word'},
-es:{dir:'ltr',cur:'MAD',kg:'Kg',brand:'Productos Naturales Marroquíes',brandSub:'100% Natural',cart:'Carrito',orderNow:'Pedir ahora 🍯',cartTitle:'Tu carrito',total:'Total:',checkout:'Pedir por WhatsApp 💬',clear:'Vaciar carrito',close:'Cerrar ✕',badge:'🍯 Miel pura 100% natural - Tienda en Tánger y Erfoud',hero1:'Miel pura 100% natural',hero2:'8 tipos naturales.',heroText:'Miel pura 100% natural, sin azúcar añadido. De nuestra tienda en Tánger, y también tenemos una tienda en Erfoud, envío a todo Marruecos.',seeHoney:'Ver la miel ↓',quizBtn:'Elige tu miel 🐝',clients:'clientes',statTypes:'tipos de miel',statRate:'valoración',statShops:'nuestras tiendas',guarantee:'🛡️ Garantía de calidad: si no te gusta, te devolvemos tu dinero',heroCardText:'La más fuerte - inmunidad y energía',quizTitle:'🐝 ¿Qué miel te conviene?',quizSub:'Elige tu objetivo',calcTitle:'⚖️ Calcula tu precio',calcSub:'Mueve el cursor',howManyKg:'¿Cuántos kilos quieres?',addCart:'Añadir al carrito 🛒',whyTitle:'🍯 ¿Por qué nuestra miel?',productsTitle:'Nuestras mieles - 8 tipos 🍯',productsSub:'Busca, ordena y elige',all:'Todo - 8',sortDefault:'Orden: Mejor',sortLow:'Precio: menor a mayor',sortHigh:'Precio: mayor a menor',sortStrong:'Fuerza: más fuerte',featuresTitle:'🍯 Propiedades de la miel y consejos',featuresSub:'Pureza, conservación, uso y recetas',reviewsTitle:'⭐ Opiniones de clientes',manager:'Gerente',ownerText:'Soy Otmane, gerente de Honey Drops. Miel 100% natural, de nuestra tienda en Tánger, y también tenemos una tienda en Erfoud.',city:'Tánger y Erfoud - Marruecos',twoShops:'🏪 Tenemos una tienda en Tánger y otra en Erfoud',talkOtmane:'Hablar con Otmane por WhatsApp 💬',instaTitle:'Síguenos en Instagram',instaSub:'Contáctanos en nuestra página, respondemos tan rápido como en WhatsApp',instaNote:'Respondemos en Instagram igual de rápido : @honey_drops3 y @0tm7ane8',deliveryTitle:'🚚 Envío a todo Marruecos',deliverySub:'Todas las ciudades y pueblos de Marruecos, pago contra entrega',deliveryNote:'📦 Tenemos una tienda en Tánger y otra en Erfoud, y estés donde estés en Marruecos, tu miel llega a tu puerta',faqTitle:'❓ Preguntas frecuentes',orderTitle:'Pide tu miel 🍯',orderSub:'Completa el formulario y te llamaremos',name:'Nombre:',phone:'Teléfono:',cityLabel:'Ciudad:',address:'Dirección:',orderWa:'Pedir por WhatsApp 🍯 - '+PHONE,replyFast:'Otmane responde en menos de 5 minutos',footerText:'100% Natural • Tienda en Tánger y Erfoud • Marruecos',empty:'Carrito vacío 🍯',qty:'Cant.',add:'+ Carrito 🛒',addHalf:'Añadir 0.5 Kg',noHalf:'No disponible en 0.5 Kg',strength:'Fuerza',hello:'Hola Otmane, quiero preguntar sobre la miel, por favor 🍯',quizResult:'Te recomendamos:',morning:'☀️ Día',night:'🌙 Noche',free:'🚚 Envío gratis desde 500 MAD',freeDone:'🎉 ¡Envío gratis!',freeLeft:'🚚 Te faltan',noResult:'🍯 Sin resultados, prueba otra palabra'}
+ar:{dir:'rtl',cur:'درهم',kg:'كيلوغرام',brand:'منتجات مغربية طبيعية',brandSub:'طبيعي 100%',cart:'السلة',orderNow:'اطلب الآن 🍯',cartTitle:'سلة التسوق',total:'المجموع:',checkout:'الطلب عبر واتساب 💬',clear:'إفراغ السلة',close:'إغلاق ✕',badge:'🍯 عسل حر 100% طبيعي - من محلنا في طنجة و أرفود',hero1:'عسل حر 100% طبيعي',hero2:'8 أنواع طبيعية.',heroText:'عسل حر 100% طبيعي، بدون سكر مضاف. من محلنا في طنجة مباشرة إليك، وعندنا محل في أرفود، والتوصيل إلى المغرب كاملًا.',seeHoney:'شاهد العسل ↓',quizBtn:'اختر عسلك 🐝',clients:'عميل',statTypes:'أنواع عسل',statRate:'تقييم الزبناء',statShops:'محلاتنا',guarantee:'🛡️ ضمان الجودة: إذا لم يعجبك العسل، نعيد إليك مالك',heroCardText:'الأقوى - للمناعة والطاقة',quizTitle:'🐝 أي عسل يناسبك؟',quizSub:'اختر هدفك وسنقترح عليك النوع المناسب',calcTitle:'⚖️ احسب كم ستدفع',calcSub:'حرّك المؤشر وشاهد الثمن مباشرة',howManyKg:'كم كيلوغرام تريد؟',addCart:'أضف إلى السلة 🛒',whyTitle:'🍯 لماذا عسلنا مختلف؟',productsTitle:'أنواع العسل لدينا - 8 أنواع 🍯',productsSub:'ابحث، رتّب، واختر العسل، وشاهد قوة كل نوع',all:'الكل - 8',sortDefault:'الترتيب: الأفضل',sortLow:'الثمن: من الأرخص',sortHigh:'الثمن: من الأغلى',sortStrong:'القوة: من الأقوى',featuresTitle:'🍯 خصائص العسل ونصائح ذهبية',featuresSub:'النقاء، الحفظ، الاستعمال، والوصفات',reviewsTitle:'⭐ ماذا قالوا عنا؟',manager:'المسير',ownerText:'أنا عثمان، مسير Honey Drops. أبيع عسلًا حرًا 100% طبيعي من محلنا في طنجة، وعندنا محل في أرفود.',city:'طنجة و أرفود - المغرب',twoShops:'🏪 عندنا محل في طنجة و محل في أرفود',talkOtmane:'تحدث مع عثمان على واتساب 💬',instaTitle:'تابعنا على إنستغرام',instaSub:'لي بغا يتواصل معنا في صفحتنا، كنجاوبو فيها بحال واتساب',instaNote:'كنجاوبو في إنستغرام بنفس السرعة: @honey_drops3 و @0tm7ane8',deliveryTitle:'🚚 التوصيل إلى المغرب كاملًا',deliverySub:'نرسل إلى جميع المدن والقرى المغربية، والدفع عند الاستلام',deliveryNote:'📦 عندنا محل في طنجة و محل في أرفود، وأينما كنت في المغرب، عسلك يصلك إلى باب منزلك',faqTitle:'❓ الأسئلة الشائعة',orderTitle:'اطلب عسلك 🍯',orderSub:'املأ الاستمارة وسنتصل بك',name:'الاسم:',phone:'الهاتف:',cityLabel:'المدينة:',address:'العنوان:',orderWa:'الطلب عبر واتساب 🍯 - '+PHONE,replyFast:'سيرد عليك عثمان في أقل من 5 دقائق',footerText:'طبيعي 100% • محلنا في طنجة و أرفود • المغرب',empty:'السلة فارغة - أضف عسلاً 🍯',qty:'الكمية',add:'+ السلة 🛒',addHalf:'أضف 0.5 كيلوغرام',noHalf:'لا يتوفر بحجم 0.5 كيلوغرام',strength:'القوة',hello:'السلام عليكم عثمان، بغيت نسول على العسل، عافاك 🍯',quizResult:'نقترح عليك:',morning:'☀️ الصباح',night:'🌙 الليل',noResult:'🍯 لا توجد نتيجة، جرّب كلمة أخرى'},
+fr:{dir:'ltr',cur:'DH',kg:'Kg',brand:'Natural Moroccan Products',brandSub:'Bio 100%',cart:'Panier',orderNow:'Commander 🍯',cartTitle:'Votre panier',total:'Total :',checkout:'Commander sur WhatsApp 💬',clear:'Vider le panier',close:'Fermer ✕',badge:'🍯 Miel pur 100% naturel - Boutique à Tanger et Erfoud',hero1:'Miel pur 100% naturel',hero2:'8 types naturels.',heroText:'Miel pur 100% naturel, sans sucre ajouté. De notre boutique à Tanger, et nous avons aussi une boutique à Erfoud, livraison dans tout le Maroc.',seeHoney:'Voir le miel ↓',quizBtn:'Choisissez votre miel 🐝',clients:'clients',statTypes:'types de miel',statRate:'note clients',statShops:'nos boutiques',guarantee:'🛡️ Garantie qualité : satisfait ou remboursé',heroCardText:"Le plus puissant - immunité et énergie",quizTitle:'🐝 Quel miel vous convient ?',quizSub:'Choisissez votre objectif',calcTitle:'⚖️ Calculez votre prix',calcSub:'Déplacez le curseur',howManyKg:'Combien de kilos ?',addCart:'Ajouter au panier 🛒',whyTitle:'🍯 Pourquoi notre miel ?',productsTitle:'Nos miels - 8 types 🍯',productsSub:'Recherchez, triez et choisissez',all:'Tous - 8',sortDefault:'Tri : Meilleurs',sortLow:'Prix : croissant',sortHigh:'Prix : décroissant',sortStrong:'Force : plus fort',featuresTitle:'🍯 Propriétés du miel et conseils',featuresSub:'Pureté, conservation, usage et recettes',reviewsTitle:'⭐ Avis clients',manager:'Gérant',ownerText:"Je suis Otmane, gérant de Honey Drops. Miel pur 100% naturel, de notre boutique à Tanger, et nous avons aussi une boutique à Erfoud.",city:'Tanger et Erfoud - Maroc',twoShops:'🏪 Nous avons une boutique à Tanger et une à Erfoud',talkOtmane:'Parler à Otmane sur WhatsApp 💬',instaTitle:'Suivez-nous sur Instagram',instaSub:'Pour nous contacter sur notre page, nous répondons aussi vite que sur WhatsApp',instaNote:'Nous répondons sur Instagram aussi vite : @honey_drops3 et @0tm7ane8',deliveryTitle:'🚚 Livraison dans tout le Maroc',deliverySub:'Toutes les villes et villages du Maroc, paiement à la livraison',deliveryNote:'📦 Nous avons une boutique à Tanger et une à Erfoud, et partout au Maroc, votre miel arrive chez vous',faqTitle:'❓ Questions fréquentes',orderTitle:'Commandez votre miel 🍯',orderSub:'Remplissez le formulaire',name:'Nom :',phone:'Téléphone :',cityLabel:'Ville :',address:'Adresse :',orderWa:'Commander sur WhatsApp 🍯 - '+PHONE,replyFast:'Otmane répond en moins de 5 minutes',footerText:'Bio 100% • Boutique à Tanger et Erfoud • Maroc',empty:'Panier vide 🍯',qty:'Qté',add:'+ Panier 🛒',addHalf:'Ajouter 0.5 Kg',noHalf:'Non disponible en 0.5 Kg',strength:'Force',hello:'Bonjour Otmane, je veux me renseigner sur le miel, svp 🍯',quizResult:'Nous vous recommandons :',morning:'☀️ Jour',night:'🌙 Nuit',noResult:'🍯 Aucun résultat, essayez un autre mot'},
+en:{dir:'ltr',cur:'MAD',kg:'Kg',brand:'Natural Moroccan Products',brandSub:'100% Organic',cart:'Cart',orderNow:'Order now 🍯',cartTitle:'Your cart',total:'Total:',checkout:'Order on WhatsApp 💬',clear:'Clear cart',close:'Close ✕',badge:'🍯 Pure honey 100% natural - Shop in Tangier and Erfoud',hero1:'Pure honey 100% natural',hero2:'8 natural types.',heroText:'Pure honey 100% natural, no added sugar. From our shop in Tangier, and we also have a shop in Erfoud, delivery to all Morocco.',seeHoney:'See honey ↓',quizBtn:'Choose your honey 🐝',clients:'clients',statTypes:'honey types',statRate:'client rating',statShops:'our shops',guarantee:'🛡️ Quality guarantee: love it or money back',heroCardText:'The strongest - immunity & energy',quizTitle:'🐝 Which honey suits you?',quizSub:'Choose your goal',calcTitle:'⚖️ Calculate your price',calcSub:'Move the slider',howManyKg:'How many kilos?',addCart:'Add to cart 🛒',whyTitle:'🍯 Why our honey?',productsTitle:'Our honey - 8 types 🍯',productsSub:'Search, sort and choose',all:'All - 8',sortDefault:'Sort: Best',sortLow:'Price: Low to high',sortHigh:'Price: High to low',sortStrong:'Strength: Strongest',featuresTitle:'🍯 Honey properties & golden tips',featuresSub:'Purity, storage, use and recipes',reviewsTitle:'⭐ What clients say',manager:'Manager',ownerText:'I am Otmane, manager of Honey Drops. 100% natural honey, from our shop in Tangier, and we also have a shop in Erfoud.',city:'Tangier and Erfoud - Morocco',twoShops:'🏪 We have a shop in Tangier and a shop in Erfoud',talkOtmane:'Talk to Otmane on WhatsApp 💬',instaTitle:'Follow us on Instagram',instaSub:'Contact us on our page, we reply as fast as on WhatsApp',instaNote:'We reply on Instagram as fast : @honey_drops3 and @0tm7ane8',deliveryTitle:'🚚 Delivery to all Morocco',deliverySub:'All Moroccan cities and villages, cash on delivery',deliveryNote:'📦 We have a shop in Tangier and a shop in Erfoud, and wherever you are in Morocco, your honey reaches your door',faqTitle:'❓ Frequently asked questions',orderTitle:'Order your honey 🍯',orderSub:'Fill the form and we will call you',name:'Name:',phone:'Phone:',cityLabel:'City:',address:'Address:',orderWa:'Order on WhatsApp 🍯 - '+PHONE,replyFast:'Otmane replies in under 5 minutes',footerText:'100% Organic • Shop in Tangier and Erfoud • Morocco',empty:'Cart is empty 🍯',qty:'Qty',add:'+ Cart 🛒',addHalf:'Add 0.5 Kg',noHalf:'Not available in 0.5 Kg',strength:'Strength',hello:'Hello Otmane, I want to ask about the honey, please 🍯',quizResult:'We recommend:',morning:'☀️ Morning',night:'🌙 Night',noResult:'🍯 No result, try another word'},
+es:{dir:'ltr',cur:'MAD',kg:'Kg',brand:'Productos Naturales Marroquíes',brandSub:'100% Natural',cart:'Carrito',orderNow:'Pedir ahora 🍯',cartTitle:'Tu carrito',total:'Total:',checkout:'Pedir por WhatsApp 💬',clear:'Vaciar carrito',close:'Cerrar ✕',badge:'🍯 Miel pura 100% natural - Tienda en Tánger y Erfoud',hero1:'Miel pura 100% natural',hero2:'8 tipos naturales.',heroText:'Miel pura 100% natural, sin azúcar añadido. De nuestra tienda en Tánger, y también tenemos una tienda en Erfoud, envío a todo Marruecos.',seeHoney:'Ver la miel ↓',quizBtn:'Elige tu miel 🐝',clients:'clientes',statTypes:'tipos de miel',statRate:'valoración',statShops:'nuestras tiendas',guarantee:'🛡️ Garantía de calidad: si no te gusta, te devolvemos tu dinero',heroCardText:'La más fuerte - inmunidad y energía',quizTitle:'🐝 ¿Qué miel te conviene?',quizSub:'Elige tu objetivo',calcTitle:'⚖️ Calcula tu precio',calcSub:'Mueve el cursor',howManyKg:'¿Cuántos kilos quieres?',addCart:'Añadir al carrito 🛒',whyTitle:'🍯 ¿Por qué nuestra miel?',productsTitle:'Nuestras mieles - 8 tipos 🍯',productsSub:'Busca, ordena y elige',all:'Todo - 8',sortDefault:'Orden: Mejor',sortLow:'Precio: menor a mayor',sortHigh:'Precio: mayor a menor',sortStrong:'Fuerza: más fuerte',featuresTitle:'🍯 Propiedades de la miel y consejos',featuresSub:'Pureza, conservación, uso y recetas',reviewsTitle:'⭐ Opiniones de clientes',manager:'Gerente',ownerText:'Soy Otmane, gerente de Honey Drops. Miel 100% natural, de nuestra tienda en Tánger, y también tenemos una tienda en Erfoud.',city:'Tánger y Erfoud - Marruecos',twoShops:'🏪 Tenemos una tienda en Tánger y otra en Erfoud',talkOtmane:'Hablar con Otmane por WhatsApp 💬',instaTitle:'Síguenos en Instagram',instaSub:'Contáctanos en nuestra página, respondemos tan rápido como en WhatsApp',instaNote:'Respondemos en Instagram igual de rápido : @honey_drops3 y @0tm7ane8',deliveryTitle:'🚚 Envío a todo Marruecos',deliverySub:'Todas las ciudades y pueblos de Marruecos, pago contra entrega',deliveryNote:'📦 Tenemos una tienda en Tánger y otra en Erfoud, y estés donde estés en Marruecos, tu miel llega a tu puerta',faqTitle:'❓ Preguntas frecuentes',orderTitle:'Pide tu miel 🍯',orderSub:'Completa el formulario y te llamaremos',name:'Nombre:',phone:'Teléfono:',cityLabel:'Ciudad:',address:'Dirección:',orderWa:'Pedir por WhatsApp 🍯 - '+PHONE,replyFast:'Otmane responde en menos de 5 minutos',footerText:'100% Natural • Tienda en Tánger y Erfoud • Marruecos',empty:'Carrito vacío 🍯',qty:'Cant.',add:'+ Carrito 🛒',addHalf:'Añadir 0.5 Kg',noHalf:'No disponible en 0.5 Kg',strength:'Fuerza',hello:'Hola Otmane, quiero preguntar sobre la miel, por favor 🍯',quizResult:'Te recomendamos:',morning:'☀️ Día',night:'🌙 Noche',noResult:'🍯 Sin resultados, prueba otra palabra'}
 };
 const P=[
 {img:'thym.jpg',price:330,half:170,strength:90,name:{ar:'عسل الزعتر',fr:'Miel de Thym',en:'Thyme Honey',es:'Miel de Tomillo'},desc:{ar:'قوي للمناعة والحلق.',fr:'Fort pour l’immunité.',en:'Strong for immunity.',es:'Fuerte para inmunidad.'}},
@@ -322,17 +356,17 @@ function renderAll(){
 document.querySelectorAll('[data-i18n]').forEach(e=>{if(T[lang][e.dataset.i18n])e.innerHTML=T[lang][e.dataset.i18n]});
 document.getElementById('searchInput').placeholder='🔍 '+T[lang].productsSub;
 heroTitle.innerText=P[2].name[lang]+' - 1 '+T[lang].kg;heroPrice.innerHTML='<bdi dir="ltr">330 '+T[lang].cur+' / 170 '+T[lang].cur+'</bdi>';
-document.getElementById('benefits').innerHTML=benefits[lang].map(b=>`<div class="hex reveal"><div style="font-size:22px">${b[0]}</div><b>${b[1]}</b><br><span>${b[2]}</span></div>`).join('');
+document.getElementById('benefits').innerHTML=benefits[lang].map(b=>`<div class="hex reveal"><div style="font-size:28px">${b[0]}</div><b>${b[1]}</b><br><span>${b[2]}</span></div>`).join('');
 quizBtns.innerHTML=quiz[lang].map(q=>`<button onclick="quizResult.innerHTML='${T[lang].quizResult} '+P[${q[1]}].name[lang]+' - <bdi dir=ltr>'+P[${q[1]}].price+' '+T[lang].cur+'</bdi>'">${q[0]}</button>`).join('');
 featuresGrid.innerHTML=features[lang].map(f=>`<div class="feature reveal"><h3>${f[0]}</h3><p>${f[1]}</p></div>`).join('');
 calcProduct.innerHTML=`<option value="330">${P[0].name[lang]} / ${P[1].name[lang]} / ${P[2].name[lang]} - 330</option><option value="220">${P[3].name[lang]} / ${P[4].name[lang]} / ${P[5].name[lang]} / ${P[6].name[lang]} - 220</option><option value="110">${P[7].name[lang]} - 110</option>`;
 ville.innerHTML=cities[lang].map(c=>`<option>${c}</option>`).join('');
-deliveryGrid.innerHTML=deliveryZones[lang].map(d=>`<div class="reveal"><div style="font-size:24px">${d[0]}</div><h3>${d[1]}</h3><p>${d[2]}</p></div>`).join('');
+deliveryGrid.innerHTML=deliveryZones[lang].map(d=>`<div class="reveal"><div style="font-size:32px">${d[0]}</div><h3>${d[1]}</h3><p>${d[2]}</p></div>`).join('');
 faqGrid.innerHTML=faqs[lang].map(f=>`<div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">${f[0]}<span>+</span></div><div class="faq-a">${f[1]}</div></div>`).join('');
 renderProducts();calcPrice();updateCart();showReview(ri);observeReveals();animateCounters();
 }
 function animateCounters(){let target=1200,el=document.getElementById('clientCount'),el2=document.getElementById('statClients');if(!el)return;let n=0;let timer=setInterval(()=>{n+=40;if(n>=target){n=target;clearInterval(timer)}el.innerText=n;el2.innerText=n},30)}
-function confettiBurst(){let colors=['#F59E0B','#FDE68A','#FB923C','#22C55E','#EF4444'];for(let i=0;i<20;i++){let c=document.createElement('div');c.className='confetti';c.style.left=(Math.random()*100)+'vw';c.style.top='20%';c.style.background=colors[Math.floor(Math.random()*colors.length)];document.body.appendChild(c);setTimeout(()=>c.remove(),1200)}}
+function confettiBurst(){let colors=['#F59E0B','#FDE68A','#FB923C','#22C55E','#EF4444'];for(let i=0;i<28;i++){let c=document.createElement('div');c.className='confetti';c.style.left=(Math.random()*100)+'vw';c.style.top='20%';c.style.background=colors[Math.floor(Math.random()*colors.length)];c.style.transform=`rotate(${Math.random()*360}deg)`;document.body.appendChild(c);setTimeout(()=>c.remove(),1300)}}
 function renderProducts(){
 let q=(document.getElementById('searchInput')?.value||'').toLowerCase();let sort=document.getElementById('sortSelect')?.value||'default';
 let list=P.filter(p=>(currentFilter==='all'||p.price===currentFilter)&&Object.values(p.name).join(' ').toLowerCase().includes(q));
@@ -343,7 +377,7 @@ observeReveals();
 function filterMiel(c){currentFilter=c;renderProducts()}
 function changeQty(id,d){let e=document.getElementById(id);e.innerText=Math.max(1,Math.min(10,parseInt(e.innerText)+d))}
 function addToCart(i,price,size){let qty=parseInt(document.getElementById('q'+i).innerText);let name=P[i].name[lang]+' '+size;let f=cart.find(x=>x.name===name);f?f.qty+=qty:cart.push({name,price,qty});updateCart();showToast('✅ '+name);confettiBurst()}
-function updateCart(){cartCount.innerText=cart.reduce((a,i)=>a+i.qty,0);let total=0;cartItems.innerHTML=cart.length?cart.map((it,idx)=>{total+=it.price*it.qty;return `<div class="cart-item"><div><b>${it.name}</b><br><small><bdi dir="ltr">${it.price} × ${it.qty}</bdi></small></div><div><b><bdi dir="ltr">${it.price*it.qty} ${T[lang].cur}</bdi></b><br><button onclick="cart.splice(${idx},1);updateCart()" style="border:none;background:none;cursor:pointer">❌</button></div></div>`}).join(''):`<p>${T[lang].empty}</p>`;cartTotal.innerHTML='<bdi dir="ltr">'+total+' '+T[lang].cur+'</bdi>';let freeBar=document.getElementById('freeBar'),freeText=document.getElementById('freeText');if(freeBar){freeBar.style.width=Math.min(100,total/500*100)+'%';freeText.innerHTML=total>=500?T[lang].freeDone:T[lang].freeLeft+' <bdi dir="ltr">'+(500-total)+' '+T[lang].cur+'</bdi> - '+T[lang].free}}
+function updateCart(){cartCount.innerText=cart.reduce((a,i)=>a+i.qty,0);let total=0;cartItems.innerHTML=cart.length?cart.map((it,idx)=>{total+=it.price*it.qty;return `<div class="cart-item"><div><b>${it.name}</b><br><small><bdi dir="ltr">${it.price} × ${it.qty}</bdi></small></div><div><b><bdi dir="ltr">${it.price*it.qty} ${T[lang].cur}</bdi></b><br><button onclick="cart.splice(${idx},1);updateCart()" style="border:none;background:none;cursor:pointer">❌</button></div></div>`}).join(''):`<p>${T[lang].empty}</p>`;cartTotal.innerHTML='<bdi dir="ltr">'+total+' '+T[lang].cur+'</bdi>';}
 function toggleCart(o){cartDrawer.classList.toggle('open',o);overlay.classList.toggle('show',o)}
 function checkout(){if(!cart.length)return alert(T[lang].empty);let msg=T[lang].hello+'\n\n'+cart.map(i=>i.name+' ×'+i.qty+' = '+(i.price*i.qty)+' '+T[lang].cur).join('\n')+'\n\n'+T[lang].total+' '+cartTotal.innerText;window.open('https://wa.me/212638707053?text='+encodeURIComponent(msg),'_blank')}
 function calcPrice(){let k=parseFloat(kiloRange.value),p=parseFloat(calcProduct.value||330);kiloLabel.innerHTML='<bdi dir="ltr">'+k+' '+T[lang].kg+'</bdi>';calcTotal.innerHTML='<bdi dir="ltr">'+Math.round(k*p)+' '+T[lang].cur+'</bdi>'}
@@ -351,8 +385,10 @@ function addCalcToCart(){cart.push({name:calcProduct.options[calcProduct.selecte
 function commander(){let msg=T[lang].hello+'\n'+T[lang].name+' '+nom.value+'\n'+T[lang].phone+' '+tel.value+'\n'+T[lang].cityLabel+' '+ville.value+'\n'+T[lang].address+' '+adresse.value;if(cart.length)msg+='\n\n'+cart.map(i=>i.name+' ×'+i.qty).join('\n');window.open('https://wa.me/212638707053?text='+encodeURIComponent(msg),'_blank')}
 function showReview(i){ri=i;reviewText.innerText=reviews[lang][i][0];reviewName.innerText=reviews[lang][i][1];document.querySelectorAll('.dots span').forEach((d,x)=>d.classList.toggle('active',x===i))}
 function openModal(i){let p=P[i];modalImg.src=p.img;modalTitle.innerText=p.name[lang]+' - 1 '+T[lang].kg;modalDesc.innerText=p.desc[lang]+' • '+T[lang].strength+': '+p.strength+'%';modalMeter.style.width=p.strength+'%';modalPrice.innerHTML='<bdi dir="ltr">'+p.price+' '+T[lang].cur+'</bdi>'+(p.half?' / <bdi dir="ltr">0.5 '+T[lang].kg+' = '+p.half+' '+T[lang].cur+'</bdi>':'');modalAdd.innerText='🛒 '+T[lang].add;modalAdd.onclick=()=>{addToCart(i,p.price,'1 '+T[lang].kg);document.getElementById('modal').style.display='none'};document.getElementById('modal').style.display='grid'}
-function showToast(text){let t=document.getElementById('toast');t.innerText=text;t.style.opacity='1';setTimeout(()=>{t.style.opacity='0'},2000)}
+function showToast(text){let t=document.getElementById('toast');t.innerText=text;t.style.opacity='1';t.style.transform='translateY(0)';setTimeout(()=>{t.style.opacity='0';t.style.transform='translateY(15px)'},2200)}
 function observeReveals(){let io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.12});document.querySelectorAll('.reveal:not(.show)').forEach(el=>io.observe(el))}
+document.addEventListener('mousemove',(e)=>{const heroImg=document.querySelector('.hero-img');if(heroImg && window.innerWidth>700){const r=heroImg.getBoundingClientRect();const x=(e.clientX-(r.left+r.width/2))/r.width;const y=(e.clientY-(r.top+r.height/2))/r.height;heroImg.style.transform=`perspective(900px) rotateY(${x*12}deg) rotateX(${-y*12}deg)`}});
+document.addEventListener('mouseover',(e)=>{const card=e.target.closest('.card');if(!card)return;card.addEventListener('mousemove',(ev)=>{const r=card.getBoundingClientRect();const x=(ev.clientX-(r.left+r.width/2))/r.width;const y=(ev.clientY-(r.top+r.height/2))/r.height;card.style.transform=`perspective(800px) rotateY(${x*16}deg) rotateX(${-y*16}deg) translateY(-8px) scale(1.02)`});card.addEventListener('mouseleave',()=>{card.style.transform=''}, {once:true})});
 setInterval(()=>showReview((ri+1)%3),4000);
 renderAll();
 const savedTheme=localStorage.getItem('honeyTheme');const hour=new Date().getHours();
