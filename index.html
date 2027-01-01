@@ -123,7 +123,7 @@ header{background:rgba(18,10,0,.72);backdrop-filter:blur(18px);padding:24px 4% 1
 .cart-item{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid rgba(253,230,138,.2)}
 .free-box{background:rgba(245,158,11,.12);border:1px solid rgba(245,158,11,.5);border-radius:16px;padding:14px;margin:14px 0}
 footer{background:#0B0500;color:#FDE68A;padding:32px 4%;text-align:center;border-top:1px solid rgba(245,158,11,.4)}
-.wa-float{position:fixed;bottom:18px;inset-inline-end:16px;width:58px;height:58px;background:#25D366;border-radius:50%;display:grid;place-items:center;font-size:30px;z-index:300;text-decoration:none;box-shadow:0 15px 35px rgba(37,211,102,.45);animation:float 2.5s ease-in-out infinite}
+.wa-float{position:fixed;bottom:18px;inset-inline-end:16px;width:58px;height:58px;background:#25D366;border-radius:50%;display:grid;place-items:center;font-size:30px;z-index:300;text-decoration:none;box-shadow:0 15px 35px rgba(37,211,102,.45)}
 .reveal{opacity:0;transform:translateY(28px);transition:.7s ease}.reveal.show{opacity:1;transform:none}
 #toast{position:fixed;bottom:92px;inset-inline-end:16px;background:#120A00;color:#FDE68A;border:1px solid #F59E0B;padding:14px 18px;border-radius:18px;font-weight:900;z-index:600;opacity:0;transform:translateY(15px);transition:.35s;pointer-events:none;box-shadow:0 20px 45px rgba(0,0,0,.45)}
 .honey-3d{position:absolute;top:70px;inset-inline-start:48%;width:62px;height:80px;background:linear-gradient(135deg,#FDE68A,#F59E0B,#EA580C);border-radius:50% 50% 50% 50% / 60% 60% 40% 40%;box-shadow:0 20px 40px rgba(245,158,11,.5), inset -10px -10px 20px rgba(146,64,14,.5), inset 10px 10px 20px rgba(255,255,255,.4);animation:honey3d 4s ease-in-out infinite;z-index:1}
@@ -136,41 +136,7 @@ footer{background:#0B0500;color:#FDE68A;padding:32px 4%;text-align:center;border
 .confetti{position:fixed;width:10px;height:14px;z-index:800;pointer-events:none;border-radius:2px;animation:fallConfetti 1.2s ease-in forwards}
 @keyframes fallConfetti{to{transform:translateY(320px) rotate(720deg);opacity:0}}
 *{max-width:100%}
-@media(max-width:600px){
-  header{padding:20px 12px 10px;gap:8px}
-  .logo{font-size:19px}
-  #langSelect,#themeBtn,.cart-btn,.btn{flex:1;font-size:13px;padding:10px 8px;text-align:center}
-  .hero{padding:30px 12px 40px;gap:18px}
-  .hero h1{font-size:34px;line-height:1.2}
-  .hero p{font-size:15px}
-  .hero-btns a{min-width:100%}
-  .hero-img{padding:12px}
-  .section{padding:28px 12px}
-  .section h2{font-size:24px}
-  .calc,.quiz{padding:18px}
-  .calc-result{max-width:100%}
-  .grid{grid-template-columns:1fr}
-  .honey-grid{grid-template-columns:repeat(2,1fr)}
-  .card img{height:210px}
-  .card-body{padding:14px}
-  .owner{padding:18px}
-  .form-box{padding:18px}
-  #cartDrawer{width:100%;max-width:100%}
-  .wa-float{bottom:16px;width:54px;height:54px}
-  #toast{left:12px;right:12px;text-align:center}
-  .announce{font-size:12px}
-  .honey-3d{display:none}
-}
-@media(min-width:601px) and (max-width:900px){
-  header{padding:22px 3%}
-  .hero{padding:40px 3% 50px}
-  .section{padding:34px 3%}
-  .grid{grid-template-columns:repeat(2,1fr)}
-  .honey-grid{grid-template-columns:repeat(3,1fr)}
-  #cartDrawer{width:360px}
-}
-@media(min-width:901px){.wrap{padding:0 10px}.hero{padding:55px 4% 65px}}
-/* ===== 1 - لون الصباح ===== */
+/* لون الصباح */
 body.light{background:#FFFEF5;color:#451A03}
 body.light::before{background:linear-gradient(180deg,#FFFEF5,#FFF3D6 50%,#FFFEF5)}
 body.light header{background:#fff;border-bottom:2px solid #F59E0B}
@@ -212,57 +178,78 @@ body.light footer{background:#451A03;color:#FDE68A}
 body.light .stat{background:#fff}
 body.light .stat span{color:#92400E !important;font-weight:800}
 body.light .review-box{color:#451A03}
-/* ===== 2 - التيليفون مريكل 100% - عمود واحد ===== */
+/* التيليفون: صغير وقياسو */
 @media(max-width:600px){
-  html,body{overflow-x:hidden !important;width:100% !important}
-  .wrap{width:100% !important;max-width:100% !important;padding:0 10px !important;overflow-x:hidden}
-  .announce{font-size:11px !important;line-height:1.7 !important;padding:12px 8px 6px !important;white-space:normal !important}
-  header{flex-direction:column !important;align-items:stretch !important;padding:12px 10px !important}
-  .logo{font-size:18px !important;line-height:1.4 !important;text-align:center !important;width:100% !important}
-  .logo span{font-size:11px !important}
-  .header-right{width:100% !important;flex-direction:column !important;gap:8px !important}
-  .header-right>*{width:100% !important;flex:none !important;text-align:center}
-  #langSelect,#themeBtn,.cart-btn,.btn{width:100% !important;font-size:14px !important;padding:12px !important}
-  .hero{flex-direction:column !important;padding:16px 8px 24px !important;gap:16px !important;overflow:hidden}
-  .hero-text{min-width:0 !important;width:100% !important;flex:none !important;text-align:right !important}
-  .badge{font-size:12px !important;line-height:1.6 !important;white-space:normal !important;text-align:center;width:100%}
-  .hero h1{font-size:26px !important;line-height:1.5 !important;margin:14px 0 !important;text-align:right !important;word-break:break-word !important;overflow-wrap:anywhere !important}
-  .hero h1 span{word-break:break-word !important}
-  .hero p{font-size:14px !important;line-height:1.8 !important;text-align:right !important;word-break:break-word !important;overflow-wrap:anywhere !important}
-  .hero-btns{flex-direction:column !important;gap:10px !important}
-  .hero-btns a{width:100% !important;flex:none !important;min-width:0 !important;font-size:14px !important;padding:14px 10px !important}
-  .hero-img{min-width:0 !important;width:100% !important;flex:none !important;padding:12px !important}
-  .hero-img img{aspect-ratio:16/10 !important}
-  .stats{flex-direction:column !important;gap:10px !important}
-  .stat{width:100% !important;min-width:0 !important}
-  .guarantee{font-size:13px !important;line-height:1.7 !important}
-  .marquee{font-size:11px !important}
-  .section{padding:22px 8px !important}
-  .section h2{font-size:22px !important;line-height:1.5 !important}
-  .sub{font-size:13px !important;line-height:1.7 !important}
-  .calc,.quiz{flex-direction:column !important;padding:16px !important}
-  .calc-box{min-width:0 !important;width:100% !important}
-  .calc-result{max-width:100% !important;width:100% !important}
-  .search-bar{flex-direction:column !important}
-  .search-bar input,.search-bar select{min-width:0 !important;width:100% !important;flex:none !important}
-  .grid{grid-template-columns:1fr !important;gap:14px !important}
-  .honey-grid{grid-template-columns:1fr 1fr !important;gap:10px !important}
-  .hex,.feature{padding:14px 8px !important}
-  .card{width:100% !important}
-  .card img{height:200px !important}
-  .card-body{padding:14px !important}
-  .price-row{flex-direction:column !important;align-items:flex-start !important;gap:8px}
-  .owner{flex-direction:column !important;padding:16px !important;text-align:center}
-  .owner>div{width:100% !important;min-width:0 !important}
-  .insta-btn,.wa-btn{width:100% !important;max-width:100% !important;word-break:break-all !important;white-space:normal !important;text-align:center;box-sizing:border-box}
-  .delivery{grid-template-columns:1fr 1fr !important;gap:10px !important}
-  .delivery,.review-box,.form-box{padding:16px !important}
-  .form-box input,.form-box select,.form-box textarea{font-size:14px !important}
-  footer{padding:22px 10px !important;font-size:13px !important;line-height:1.8 !important}
-  .wa-float{bottom:85px !important;width:50px !important;height:50px !important;font-size:24px !important}
-  #cartDrawer{width:100% !important;max-width:100% !important}
-  #toast{left:10px !important;right:10px !important;text-align:center}
-  .hero::after,.bee-fly,.float-jar,.honey-3d,.bee-3d,.owner::after{display:none !important}
+  html,body{overflow-x:hidden !important;width:100%}
+  .wrap{padding:0 12px !important;overflow-x:hidden}
+  .announce{font-size:11px !important;line-height:1.6;padding:22px 8px 6px !important}
+  header{padding:10px 0 !important;gap:8px}
+  .logo{font-size:17px !important;line-height:1.3}
+  .logo span{font-size:10px !important}
+  .header-right{gap:6px !important}
+  #langSelect,#themeBtn,.cart-btn,.btn{flex:1 1 46% !important;font-size:12px !important;padding:8px 6px !important;text-align:center}
+  .marquee{font-size:11px !important;padding:8px 0}
+  .hero{flex-direction:column !important;padding:18px 0 24px !important;gap:16px}
+  .hero-text,.hero-img{min-width:0 !important;width:100%;flex:none !important}
+  .badge{font-size:11px !important;padding:6px 10px;line-height:1.6}
+  .hero h1{font-size:28px !important;line-height:1.35;margin:12px 0 !important;overflow-wrap:break-word}
+  .hero p{font-size:13px !important;line-height:1.8}
+  .hero-btns{margin-top:14px;gap:8px}
+  .hero-btns a{flex:1 1 46% !important;min-width:0 !important;font-size:13px !important;padding:10px 8px !important}
+  .stats{gap:8px;margin-top:12px}
+  .stat{flex:1 1 46% !important;min-width:0 !important;padding:10px 8px}
+  .stat b{font-size:19px}
+  .stat span{font-size:11px}
+  .guarantee{font-size:12px;padding:10px;line-height:1.7}
+  .hero-img{padding:12px;border-radius:22px}
+  .hero-img h3{font-size:15px}
+  #heroPrice{font-size:20px !important}
+  .section{padding:24px 0 !important}
+  .section h2{font-size:21px !important;line-height:1.4}
+  .sub{font-size:12px;line-height:1.7;margin-bottom:14px}
+  .calc,.quiz{padding:16px !important;border-radius:20px;flex-direction:column}
+  .calc-box{min-width:0 !important;width:100%}
+  .calc-result{max-width:100%;width:100%;padding:14px}
+  .calc-result b{font-size:24px}
+  .quiz button{font-size:12px;padding:9px 12px;margin:4px}
+  .search-bar{flex-direction:column;gap:8px}
+  .search-bar input,.search-bar select{min-width:0 !important;width:100%;padding:11px;font-size:13px}
+  .lang-btn{font-size:12px;padding:7px 11px}
+  .grid{grid-template-columns:1fr !important;gap:14px}
+  .honey-grid{grid-template-columns:1fr 1fr !important;gap:10px}
+  .hex,.feature{padding:14px 10px;border-radius:16px}
+  .hex b{font-size:13px}.hex span{font-size:11px}
+  .feature h3{font-size:14px}.feature p{font-size:12px}
+  .card{border-radius:20px}
+  .card img{height:180px}
+  .card-body{padding:13px}
+  .card-body h3{font-size:16px}
+  .price{font-size:19px}
+  .add{font-size:12px;padding:9px 13px}
+  .owner{padding:16px;border-radius:20px;flex-direction:column;align-items:center;text-align:center}
+  .owner>div{min-width:0 !important;width:100%}
+  .avatar{width:64px;height:64px}
+  .owner h2{font-size:19px}
+  .owner p{font-size:13px}
+  .insta-btn,.wa-btn{font-size:12px;padding:9px 13px;margin:6px 3px 0;max-width:100%;word-break:break-all}
+  .delivery{grid-template-columns:1fr 1fr !important;gap:10px;padding:14px}
+  .delivery h3{font-size:13px}.delivery p{font-size:11px}
+  .review-box,.form-box{padding:16px}
+  .form-box label{font-size:13px}
+  .form-box input,.form-box select,.form-box textarea{padding:11px;font-size:13px}
+  .form-box button{padding:13px;font-size:14px}
+  .faq-q{font-size:13px;padding:13px}
+  .faq-a{font-size:12px}
+  footer{padding:22px 10px;font-size:12px;line-height:1.8}
+  .wa-float{width:48px;height:48px;font-size:24px;bottom:76px}
+  .bee-3d{font-size:34px;bottom:76px}
+  #cartDrawer{width:88%;max-width:88%}
+  #toast{left:12px;right:12px;text-align:center;font-size:13px}
+  .hero::after,.bee-fly,.float-jar,.honey-3d,.owner::after{display:none !important}
+}
+@media(min-width:601px) and (max-width:900px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .honey-grid{grid-template-columns:repeat(3,1fr)}
 }
 </style>
 </head>
@@ -275,12 +262,7 @@ body.light .review-box{color:#451A03}
 <header>
 <div class="logo">🍯 <span data-i18n="brand"></span><br><span data-i18n="brandSub"></span></div>
 <div class="header-right">
-<select id="langSelect" onchange="setLang(this.value)">
-<option value="ar">🌍 العربية</option>
-<option value="fr">🌍 Français</option>
-<option value="en">🌍 English</option>
-<option value="es">🌍 Español</option>
-</select>
+<select id="langSelect" onchange="setLang(this.value)"><option value="ar">🌍 العربية</option><option value="fr">🌍 Français</option><option value="en">🌍 English</option><option value="es">🌍 Español</option></select>
 <button id="themeBtn" onclick="toggleTheme()">☀️ الصباح</button>
 <button class="cart-btn" onclick="toggleCart(true)">🛒 <span data-i18n="cart"></span> <span id="cartCount">0</span></button>
 <a href="#order" class="btn" data-i18n="orderNow"></a>
@@ -293,46 +275,28 @@ body.light .review-box{color:#451A03}
 <button onclick="cart=[];updateCart()" style="width:100%;padding:10px;border-radius:12px;margin-top:8px;background:#FFF7ED;color:#120A00;border:none;cursor:pointer" data-i18n="clear"></button>
 <button onclick="toggleCart(false)" style="width:100%;background:rgba(245,158,11,.15);color:#D97706;border:1px solid #F59E0B;padding:10px;border-radius:12px;margin-top:8px;cursor:pointer" data-i18n="close"></button></div>
 <div class="marquee"><span>🍯 عسل حر 100% طبيعي &nbsp;•&nbsp; 🏪 محل في طنجة و محل في أرفود &nbsp;•&nbsp; 🚚 التوصيل إلى المغرب كاملًا &nbsp;•&nbsp; 💵 الدفع عند الاستلام &nbsp;•&nbsp; 📸 @honey_drops3 &nbsp;•&nbsp; 🍯 عسل حر 100% طبيعي &nbsp;•&nbsp; 🏪 محل في طنجة و محل في أرفود &nbsp;•&nbsp; 🚚 التوصيل إلى المغرب كاملًا &nbsp;•&nbsp;</span></div>
-<section class="hero"><div class="bee-fly">🐝</div><div class="bee-fly" style="animation-delay:3s;top:60px">🐝</div>
-<div class="honey-3d"></div>
-<div class="float-jar" style="top:15px;inset-inline-end:6%">🍯</div>
-<div class="float-jar" style="bottom:15px;inset-inline-start:6%;animation-delay:1.5s">🐝</div>
+<section class="hero"><div class="bee-fly">🐝</div><div class="bee-fly" style="animation-delay:3s;top:60px">🐝</div><div class="honey-3d"></div>
+<div class="float-jar" style="top:15px;inset-inline-end:6%">🍯</div><div class="float-jar" style="bottom:15px;inset-inline-start:6%;animation-delay:1.5s">🐝</div>
 <div class="hero-text"><span class="badge" data-i18n="badge"></span>
 <h1><span data-i18n="hero1"></span><br><span data-i18n="hero2"></span></h1><p data-i18n="heroText"></p>
 <div class="hero-btns"><a class="btn-gold" href="#miel" data-i18n="seeHoney"></a><a class="btn-white" href="#quiz" data-i18n="quizBtn"></a></div>
 <p style="margin-top:15px">⭐ <bdi dir="ltr">4.9</bdi> • <span id="clientCount">0</span>+ <span data-i18n="clients"></span> • 📞 <bdi dir="ltr">+212 6 38 70 70 53</bdi> • <bdi dir="ltr">@honey_drops3</bdi></p>
-<div class="stats">
-<div class="stat"><b><span id="statClients">0</span>+</b><span data-i18n="clients"></span></div>
-<div class="stat"><b>8</b><span data-i18n="statTypes"></span></div>
-<div class="stat"><b>4.9 ⭐</b><span data-i18n="statRate"></span></div>
-<div class="stat"><b>2 🏪</b><span data-i18n="statShops"></span></div>
-</div>
+<div class="stats"><div class="stat"><b><span id="statClients">0</span>+</b><span data-i18n="clients"></span></div><div class="stat"><b>8</b><span data-i18n="statTypes"></span></div><div class="stat"><b>4.9 ⭐</b><span data-i18n="statRate"></span></div><div class="stat"><b>2 🏪</b><span data-i18n="statShops"></span></div></div>
 <div class="guarantee" data-i18n="guarantee"></div></div>
 <div class="hero-img"><img src="daghmos-kbir.jpg" onclick="openModal(2)"><h3 id="heroTitle" style="margin-top:10px"></h3><p data-i18n="heroCardText" style="color:#D97706"></p><p id="heroPrice" style="font-size:28px;font-weight:900;color:#F59E0B"></p></div>
 </section>
 <section class="section" id="quiz"><div class="quiz"><h2 data-i18n="quizTitle"></h2><p data-i18n="quizSub"></p><div id="quizBtns"></div><div id="quizResult"></div></div></section>
-<section class="section" style="padding-top:0"><div class="calc">
-<div class="calc-box"><h2 data-i18n="calcTitle"></h2><p data-i18n="calcSub"></p>
+<section class="section" style="padding-top:0"><div class="calc"><div class="calc-box"><h2 data-i18n="calcTitle"></h2><p data-i18n="calcSub"></p>
 <label style="display:block;margin-top:15px"><span data-i18n="howManyKg"></span> <b id="kiloLabel"></b></label>
 <input type="range" id="kiloRange" min="0.5" max="5" step="0.5" value="1" oninput="calcPrice()">
 <select id="calcProduct" onchange="calcPrice()" style="width:100%;padding:9px;border-radius:10px;border:none"></select></div>
-<div class="calc-result"><small data-i18n="total"></small><br><b id="calcTotal"></b><br>
-<button onclick="addCalcToCart()" style="background:#451A03;color:#fff;border:none;padding:10px 20px;border-radius:20px;margin-top:10px;font-weight:800;cursor:pointer" data-i18n="addCart"></button></div>
-</div></section>
+<div class="calc-result"><small data-i18n="total"></small><br><b id="calcTotal"></b><br><button onclick="addCalcToCart()" style="background:#451A03;color:#fff;border:none;padding:10px 20px;border-radius:20px;margin-top:10px;font-weight:800;cursor:pointer" data-i18n="addCart"></button></div></div></section>
 <section class="section" style="padding-top:0"><h2 data-i18n="whyTitle"></h2><div class="honey-grid" id="benefits" style="margin-top:18px"></div></section>
-<section class="section" id="miel" style="padding-top:0">
-<h2 data-i18n="productsTitle"></h2><p class="sub" data-i18n="productsSub"></p>
-<div class="search-bar">
-<input id="searchInput" oninput="renderProducts()" placeholder="🔍 ابحث: الزعتر، السدر، الدغموس...">
-<select id="sortSelect" onchange="renderProducts()"><option value="default" data-i18n="sortDefault">الترتيب: الأفضل</option><option value="low" data-i18n="sortLow">الثمن: من الأرخص</option><option value="high" data-i18n="sortHigh">الثمن: من الأغلى</option><option value="strong" data-i18n="sortStrong">القوة: من الأقوى</option></select>
-</div>
-<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px">
-<button class="lang-btn" onclick="filterMiel('all')" data-i18n="all"></button>
-<button class="lang-btn" onclick="filterMiel(330)"><bdi dir="ltr">330</bdi></button>
-<button class="lang-btn" onclick="filterMiel(220)"><bdi dir="ltr">220</bdi></button>
-<button class="lang-btn" onclick="filterMiel(110)"><bdi dir="ltr">110</bdi></button></div>
-<div class="grid" id="productGrid"></div>
-</section>
+<section class="section" id="miel" style="padding-top:0"><h2 data-i18n="productsTitle"></h2><p class="sub" data-i18n="productsSub"></p>
+<div class="search-bar"><input id="searchInput" oninput="renderProducts()" placeholder="🔍 ابحث: الزعتر، السدر، الدغموس...">
+<select id="sortSelect" onchange="renderProducts()"><option value="default" data-i18n="sortDefault">الترتيب: الأفضل</option><option value="low" data-i18n="sortLow">الثمن: من الأرخص</option><option value="high" data-i18n="sortHigh">الثمن: من الأغلى</option><option value="strong" data-i18n="sortStrong">القوة: من الأقوى</option></select></div>
+<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px"><button class="lang-btn" onclick="filterMiel('all')" data-i18n="all"></button><button class="lang-btn" onclick="filterMiel(330)"><bdi dir="ltr">330</bdi></button><button class="lang-btn" onclick="filterMiel(220)"><bdi dir="ltr">220</bdi></button><button class="lang-btn" onclick="filterMiel(110)"><bdi dir="ltr">110</bdi></button></div>
+<div class="grid" id="productGrid"></div></section>
 <section class="section" style="padding-top:0"><h2 data-i18n="featuresTitle"></h2><p class="sub" data-i18n="featuresSub"></p><div class="grid" id="featuresGrid"></div></section>
 <section class="section" style="padding-top:0"><h2 style="text-align:center" data-i18n="reviewsTitle"></h2>
 <div class="review-box"><div class="stars">★★★★★</div><p id="reviewText" style="margin:12px 0"></p><b id="reviewName"></b>
@@ -344,29 +308,18 @@ body.light .review-box{color:#451A03}
 <a class="insta-btn" href="https://www.instagram.com/honey_drops3/" target="_blank">📸 Instagram <bdi dir="ltr">@honey_drops3</bdi></a>
 <a class="insta-btn" href="https://www.instagram.com/0tm7ane8/" target="_blank" style="background:#120A00">📸 <bdi dir="ltr">@0tm7ane8</bdi></a>
 <a class="wa-btn" href="https://wa.me/212638707053" target="_blank" data-i18n="talkOtmane"></a></div></div></section>
-<section class="section" style="padding-top:0">
-<div style="background:linear-gradient(135deg,#92400E,#F59E0B,#FB923C);border-radius:28px;padding:26px;text-align:center">
-<h2 style="color:#120A00" data-i18n="instaTitle"></h2>
-<p style="color:#120A00;font-weight:800;margin:10px 0" data-i18n="instaSub"></p>
+<section class="section" style="padding-top:0"><div style="background:linear-gradient(135deg,#92400E,#F59E0B,#FB923C);border-radius:28px;padding:26px;text-align:center">
+<h2 style="color:#120A00" data-i18n="instaTitle"></h2><p style="color:#120A00;font-weight:800;margin:10px 0" data-i18n="instaSub"></p>
 <a href="https://www.instagram.com/honey_drops3/" target="_blank" style="display:inline-block;background:linear-gradient(45deg,#F58529,#DD2A7B,#8134AF);color:#fff;padding:14px 26px;border-radius:30px;text-decoration:none;font-weight:900;margin:6px">📸 <bdi dir="ltr">@honey_drops3</bdi></a>
 <a href="https://www.instagram.com/0tm7ane8/" target="_blank" style="display:inline-block;background:#120A00;color:#FDE68A;padding:14px 26px;border-radius:30px;text-decoration:none;font-weight:900;margin:6px">📸 <bdi dir="ltr">@0tm7ane8</bdi></a>
-<p style="color:#120A00;font-weight:800;margin-top:12px" data-i18n="instaNote"></p>
-</div>
-</section>
-<section class="section" style="padding-top:0">
-<h2 data-i18n="deliveryTitle"></h2><p class="sub" data-i18n="deliverySub"></p>
-<div class="delivery" id="deliveryGrid"></div>
-<div class="delivery-note" data-i18n="deliveryNote"></div>
-</section>
+<p style="color:#120A00;font-weight:800;margin-top:12px" data-i18n="instaNote"></p></div></section>
+<section class="section" style="padding-top:0"><h2 data-i18n="deliveryTitle"></h2><p class="sub" data-i18n="deliverySub"></p>
+<div class="delivery" id="deliveryGrid"></div><div class="delivery-note" data-i18n="deliveryNote"></div></section>
 <section class="section" style="padding-top:0"><h2 style="text-align:center" data-i18n="faqTitle"></h2><div class="faq" id="faqGrid" style="margin-top:18px"></div></section>
-<section class="section" id="order" style="padding-top:0">
-<h2 style="text-align:center" data-i18n="orderTitle"></h2><p class="sub" style="text-align:center" data-i18n="orderSub"></p>
-<div class="form-box"><label data-i18n="name"></label><input id="nom">
-<label data-i18n="phone"></label><input id="tel" placeholder="06 XX XX XX XX" dir="ltr" style="text-align:left">
-<label data-i18n="cityLabel"></label><select id="ville"></select>
-<label data-i18n="address"></label><textarea id="adresse" rows="2"></textarea>
-<button onclick="commander()" data-i18n="orderWa"></button>
-<p style="text-align:center;opacity:.7;margin-top:10px" data-i18n="replyFast"></p></div></section>
+<section class="section" id="order" style="padding-top:0"><h2 style="text-align:center" data-i18n="orderTitle"></h2><p class="sub" style="text-align:center" data-i18n="orderSub"></p>
+<div class="form-box"><label data-i18n="name"></label><input id="nom"><label data-i18n="phone"></label><input id="tel" placeholder="06 XX XX XX XX" dir="ltr" style="text-align:left">
+<label data-i18n="cityLabel"></label><select id="ville"></select><label data-i18n="address"></label><textarea id="adresse" rows="2"></textarea>
+<button onclick="commander()" data-i18n="orderWa"></button><p style="text-align:center;opacity:.7;margin-top:10px" data-i18n="replyFast"></p></div></section>
 <footer><b>🍯 Honey Drops - <span data-i18n="brand"></span></b><p data-i18n="footerText"></p>
 <p><span data-i18n="manager"></span>: <bdi dir="ltr">@0tm7ane8</bdi> | 📸 <bdi dir="ltr">@honey_drops3</bdi> | 📞 <bdi dir="ltr">+212 6 38 70 70 53</bdi></p><p>© <bdi dir="ltr">2026</bdi> Honey Drops - <bdi dir="ltr">@honey_drops3</bdi></p></footer>
 </div>
@@ -418,22 +371,12 @@ deliveryGrid.innerHTML=deliveryZones[lang].map(d=>`<div class="reveal"><div styl
 faqGrid.innerHTML=faqs[lang].map(f=>`<div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">${f[0]}<span>+</span></div><div class="faq-a">${f[1]}</div></div>`).join('');
 renderProducts();calcPrice();updateCart();showReview(ri);observeReveals();animateCounters();
 }
-function animateCounters(){
-let target=1200,el=document.getElementById('clientCount'),el2=document.getElementById('statClients');
-if(!el) return;
-let n=0;let timer=setInterval(()=>{n+=40;if(n>=target){n=target;clearInterval(timer)}el.innerText=n;el2.innerText=n},30);
-}
-function confettiBurst(){
-let colors=['#F59E0B','#FDE68A','#FB923C','#22C55E','#EF4444'];
-for(let i=0;i<28;i++){let c=document.createElement('div');c.className='confetti';c.style.left=(Math.random()*100)+'vw';c.style.top='20%';c.style.background=colors[Math.floor(Math.random()*colors.length)];c.style.transform=`rotate(${Math.random()*360}deg)`;document.body.appendChild(c);setTimeout(()=>c.remove(),1300)}
-}
+function animateCounters(){let target=1200,el=document.getElementById('clientCount'),el2=document.getElementById('statClients');if(!el)return;let n=0;let timer=setInterval(()=>{n+=40;if(n>=target){n=target;clearInterval(timer)}el.innerText=n;el2.innerText=n},30)}
+function confettiBurst(){let colors=['#F59E0B','#FDE68A','#FB923C','#22C55E','#EF4444'];for(let i=0;i<28;i++){let c=document.createElement('div');c.className='confetti';c.style.left=(Math.random()*100)+'vw';c.style.top='20%';c.style.background=colors[Math.floor(Math.random()*colors.length)];document.body.appendChild(c);setTimeout(()=>c.remove(),1300)}}
 function renderProducts(){
-let q=(document.getElementById('searchInput')?.value||'').toLowerCase();
-let sort=document.getElementById('sortSelect')?.value||'default';
+let q=(document.getElementById('searchInput')?.value||'').toLowerCase();let sort=document.getElementById('sortSelect')?.value||'default';
 let list=P.filter(p=>(currentFilter==='all'||p.price===currentFilter)&&Object.values(p.name).join(' ').toLowerCase().includes(q));
-if(sort==='low')list.sort((a,b)=>a.price-b.price);
-if(sort==='high')list.sort((a,b)=>b.price-a.price);
-if(sort==='strong')list.sort((a,b)=>b.strength-a.strength);
+if(sort==='low')list.sort((a,b)=>a.price-b.price);if(sort==='high')list.sort((a,b)=>b.price-a.price);if(sort==='strong')list.sort((a,b)=>b.strength-a.strength);
 productGrid.innerHTML=list.length?list.map(p=>{let i=P.indexOf(p);return `<div class="card reveal"><img src="${p.img}" onclick="openModal(${i})"><div class="card-body"><h3>${p.name[lang]} - 1 ${T[lang].kg}</h3><p>${p.desc[lang]}</p><small>${T[lang].strength}: <bdi dir="ltr">${p.strength}%</bdi></small><div class="meter"><div style="width:${p.strength}%"></div></div><div class="qty-ctrl"><button onclick="changeQty('q${i}',-1)">-</button><span id="q${i}">1</span><button onclick="changeQty('q${i}',1)">+</button><small>${T[lang].qty}</small></div><div class="price-row"><div class="price"><bdi dir="ltr">${p.price} ${T[lang].cur}</bdi></div><button class="add" onclick="addToCart(${i},${p.price},'1 ${T[lang].kg}')">${T[lang].add}</button></div>${p.half?`<p><bdi dir="ltr">0.5 ${T[lang].kg} = ${p.half} ${T[lang].cur}</bdi> | <button onclick="addToCart(${i},${p.half},'0.5 ${T[lang].kg}')" style="border:none;background:none;color:#F59E0B;font-weight:800;cursor:pointer">${T[lang].addHalf}</button></p>`:`<p>${T[lang].noHalf}</p>`}</div></div>`}).join(''):`<p style="grid-column:1/-1;text-align:center;font-weight:900">${T[lang].noResult}</p>`;
 observeReveals();
 }
@@ -450,26 +393,8 @@ function showReview(i){ri=i;reviewText.innerText=reviews[lang][i][0];reviewName.
 function openModal(i){let p=P[i];modalImg.src=p.img;modalTitle.innerText=p.name[lang]+' - 1 '+T[lang].kg;modalDesc.innerText=p.desc[lang]+' • '+T[lang].strength+': '+p.strength+'%';modalMeter.style.width=p.strength+'%';modalPrice.innerHTML='<bdi dir="ltr">'+p.price+' '+T[lang].cur+'</bdi>'+(p.half?' / <bdi dir="ltr">0.5 '+T[lang].kg+' = '+p.half+' '+T[lang].cur+'</bdi>':'');modalAdd.innerText='🛒 '+T[lang].add;modalAdd.onclick=()=>{addToCart(i,p.price,'1 '+T[lang].kg);document.getElementById('modal').style.display='none'};document.getElementById('modal').style.display='grid'}
 function showToast(text){let t=document.getElementById('toast');t.innerText=text;t.style.opacity='1';t.style.transform='translateY(0)';setTimeout(()=>{t.style.opacity='0';t.style.transform='translateY(15px)'},2200)}
 function observeReveals(){let io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.12});document.querySelectorAll('.reveal:not(.show)').forEach(el=>io.observe(el))}
-document.addEventListener('mousemove',(e)=>{
-  const heroImg=document.querySelector('.hero-img');
-  if(heroImg && window.innerWidth>700){
-    const r=heroImg.getBoundingClientRect();
-    const x=(e.clientX-(r.left+r.width/2))/r.width;
-    const y=(e.clientY-(r.top+r.height/2))/r.height;
-    heroImg.style.transform=`perspective(900px) rotateY(${x*12}deg) rotateX(${-y*12}deg)`;
-  }
-});
-document.addEventListener('mouseover',(e)=>{
-  const card=e.target.closest('.card');
-  if(!card) return;
-  card.addEventListener('mousemove',(ev)=>{
-    const r=card.getBoundingClientRect();
-    const x=(ev.clientX-(r.left+r.width/2))/r.width;
-    const y=(ev.clientY-(r.top+r.height/2))/r.height;
-    card.style.transform=`perspective(800px) rotateY(${x*16}deg) rotateX(${-y*16}deg) translateY(-8px) scale(1.02)`;
-  });
-  card.addEventListener('mouseleave',()=>{card.style.transform=''}, {once:true});
-});
+document.addEventListener('mousemove',(e)=>{const heroImg=document.querySelector('.hero-img');if(heroImg && window.innerWidth>700){const r=heroImg.getBoundingClientRect();const x=(e.clientX-(r.left+r.width/2))/r.width;const y=(e.clientY-(r.top+r.height/2))/r.height;heroImg.style.transform=`perspective(900px) rotateY(${x*12}deg) rotateX(${-y*12}deg)`}});
+document.addEventListener('mouseover',(e)=>{const card=e.target.closest('.card');if(!card||window.innerWidth<=700)return;card.addEventListener('mousemove',(ev)=>{const r=card.getBoundingClientRect();const x=(ev.clientX-(r.left+r.width/2))/r.width;const y=(ev.clientY-(r.top+r.height/2))/r.height;card.style.transform=`perspective(800px) rotateY(${x*16}deg) rotateX(${-y*16}deg) translateY(-8px) scale(1.02)`});card.addEventListener('mouseleave',()=>{card.style.transform=''}, {once:true})});
 setInterval(()=>showReview((ri+1)%3),4000);
 renderAll();
 const savedTheme=localStorage.getItem('honeyTheme');const hour=new Date().getHours();
