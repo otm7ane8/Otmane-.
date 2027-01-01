@@ -105,42 +105,49 @@ footer{background:#0B0500;color:#FDE68A;padding:24px 4%;text-align:center;border
 .wa-float{position:fixed;bottom:14px;inset-inline-end:14px;width:48px;height:48px;background:#25D366;border-radius:50%;display:grid;place-items:center;font-size:24px;z-index:300;text-decoration:none}
 .reveal{opacity:0;transform:translateY(20px);transition:.6s}.reveal.show{opacity:1;transform:none}
 #toast{position:fixed;bottom:70px;inset-inline-end:14px;background:#120A00;color:#FDE68A;border:1px solid #F59E0B;padding:11px 14px;border-radius:14px;font-weight:900;z-index:600;opacity:0;transition:.3s;font-size:12px}
-/* الصباح */
+/* ليل و صباح - كيفما هو، ما بدلت فيه والو */
 body.light{background:#FFFEF5;color:#451A03}
+body.light::before{background:linear-gradient(180deg,#FFFEF5,#FFF3D6 50%,#FFFEF5)}
 body.light header{background:#fff;border-bottom:2px solid #F59E0B}
 body.light .hero h1{color:#451A03}
 body.light .hero p{color:#451A03!important;font-weight:700}
 body.light .badge{background:#451A03!important;color:#FDE68A!important}
 body.light .btn-white{background:#fff;color:#92400E;border-color:#F59E0B}
-body.light .hero-img,.body.light .card,.body.light .hex,.body.light .feature,.body.light .delivery,.body.light .review-box,.body.light .form-box,.body.light .faq-item,.body.light .stat{background:#fff}
+body.light .hero-img{background:#fff}
+body.light .hero-img h3{color:#451A03}
 body.light .guarantee{background:#451A03!important;color:#fff!important}
 body.light .section h2{color:#451A03}
 body.light .sub{color:#92400E!important;font-weight:800}
-body.light .calc,.body.light .quiz{background:#FFF7ED;color:#451A03}
+body.light .calc,body.light .quiz{background:#FFF7ED;color:#451A03}
 body.light .quiz button{background:#fff;color:#92400E}
 body.light #quizResult{color:#92400E}
-body.light .search-bar input{background:#fff;color:#451A03}
+body.light .search-bar input{background:#fff;color:#451A03;border-color:#F59E0B}
 body.light .search-bar select{background:#fff;color:#92400E}
+body.light .card{background:#fff}
 body.light .card-body h3{color:#451A03}
 body.light .card-body p{color:#78350F!important;font-weight:700}
 body.light .qty-ctrl button{background:#FEF3C7;color:#92400E}
+body.light .hex,body.light .feature{background:#fff}
 body.light .hex b{color:#451A03}
 body.light .hex span{color:#92400E!important;font-weight:800}
 body.light .feature h3{color:#B45309}
 body.light .feature p{color:#451A03!important;font-weight:700}
+body.light .delivery,body.light .review-box,body.light .form-box{background:#fff}
 body.light .delivery h3{color:#B45309}
 body.light .delivery p{color:#451A03!important;font-weight:700}
 body.light .delivery-note{background:#451A03;color:#fff}
+body.light .faq-item{background:#fff}
 body.light .faq-q{color:#451A03}
 body.light .faq-a{color:#78350F!important;font-weight:700}
 body.light .form-box label{color:#451A03}
-body.light .form-box input,.body.light .form-box select,.body.light .form-box textarea{background:#FFFEF5;color:#451A03}
+body.light .form-box input,body.light .form-box select,body.light .form-box textarea{background:#FFFEF5;color:#451A03;border-color:#F59E0B}
 body.light #cartDrawer{background:#fff;color:#451A03}
 body.light #toast{background:#fff;color:#451A03}
 body.light footer{background:#451A03;color:#FDE68A}
+body.light .stat{background:#fff}
 body.light .stat span{color:#92400E!important;font-weight:800}
 body.light .review-box{color:#451A03}
-/* ===== التيليفون: صغير وقياسو ===== */
+/* التيليفون صغير وقياسو فقط */
 @media(max-width:600px){
   html,body{overflow-x:hidden!important;width:100%}
   .wrap{padding:0 10px!important;overflow-x:hidden}
