@@ -170,7 +170,7 @@ footer{background:#0B0500;color:#FDE68A;padding:32px 4%;text-align:center;border
   #cartDrawer{width:360px}
 }
 @media(min-width:901px){.wrap{padding:0 10px}.hero{padding:55px 4% 65px}}
-/* ===== غير اللون ديال الصباح - والو آخر ما تبدل ===== */
+/* ===== 1 - غير لون الصباح ===== */
 body.light{background:#FFFEF5;color:#451A03}
 body.light::before{background:linear-gradient(180deg,#FFFEF5,#FFF3D6 50%,#FFFEF5)}
 body.light header{background:#fff;border-bottom:2px solid #F59E0B}
@@ -212,6 +212,21 @@ body.light footer{background:#451A03;color:#FDE68A}
 body.light .stat{background:#fff}
 body.light .stat span{color:#92400E !important;font-weight:800}
 body.light .review-box{color:#451A03}
+/* ===== 2 - تصايب التيليفون باش الكتابة ما تتقطعش ===== */
+@media(max-width:600px){
+  .announce{font-size:11px !important;line-height:1.6 !important;padding:12px 8px 6px !important;white-space:normal !important}
+  header{padding:12px 10px !important}
+  .logo{font-size:16px !important;line-height:1.3 !important;max-width:100% !important;white-space:normal !important}
+  .logo span{font-size:10px !important}
+  .header-right{width:100% !important;gap:6px !important}
+  .hero{padding:20px 12px 30px !important;overflow:hidden}
+  .hero h1{font-size:30px !important;line-height:1.3 !important;word-break:break-word}
+  .hero p{font-size:14px !important;line-height:1.7 !important;word-break:break-word}
+  .hero-btns a{font-size:14px !important;padding:13px 10px !important}
+  .wa-float{bottom:80px !important;width:50px !important;height:50px !important;font-size:24px !important}
+  .hero::after{display:none !important}
+  .marquee{font-size:12px !important}
+}
 </style>
 </head>
 <body>
